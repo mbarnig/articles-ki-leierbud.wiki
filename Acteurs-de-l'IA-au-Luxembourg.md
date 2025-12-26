@@ -95,3 +95,6 @@ L'intelligence artificielle ne vaut rien sans l'intelligence humaine pour lui do
 * Alexandre Hotton : CTO & Co-Fondateur 
 * Miso Pecirep : COO & Co-Fondateur 
 * Dotty : IA
+
+### Luxtrust
+
