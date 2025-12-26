@@ -41,7 +41,13 @@ Le directeur général est Thibaud Latour.
 
 
 ### Silicon Luxembourg
+Silicon Luxembourg is the leading startup news publication covering Luxembourg and delivering the latest insights on the hottest startups in the region.
+Silicon Luxembourg is a digital media platform focused on the startup and tech ecosystem in Luxembourg. It provides news, insights, and resources for entrepreneurs, investors, and innovators, highlighting local tech developments, startup stories, events, and industry trends. Silicon Luxembourg aims to connect and support the growth of the country’s digital and innovation community.
+“”For over 10 years, the platform’s goal has remained the same: to showcase the best of entrepreneurs and the Luxembourg tech ecosystem.”
 
+Charles-Louis Machuron is a founder and board member.
+Pierre-Yves Lanneau Saint Léger is theb CEO.
+Patrick Kersten is boardc member.
 
 ### Université du Luxembourg
 
@@ -50,7 +56,13 @@ Le directeur général est Thibaud Latour.
 
 
 ### CNPD
+La Commission nationale pour la protection des données (CNPD) est un établissement public indépendant doté de la personnalité juridique. Elle jouit de l’autonomie financière et administrative.
+Elle est chargée de vérifier la légalité des fichiers et de toutes collectes, utilisations et transmissions de renseignements concernant des individus identifiables et doit assurer dans ce contexte le respect des libertés et droits fondamentaux des personnes physiques, notamment de leur vie privée.
 
+La CNPD est un organe collégial composé de quatre membres, dont un président. Les membres sont appelés Commissaires à la protection des données.
+Sont également nommés quatre membres suppléants. Les membres suppléants sont appelés à suppléer à l’absence ou à l’empêchement de siéger des membres du collège.
+La CNPD fonctionne sous forme d'un établissement public sous tutelle du Ministre ayant dans ses attributions la protection des données (actuellement Madame Elisabeth Margue, Ministre déléguée auprès du Premier ministre, chargée des Médias et de la Connectivité). Toutefois elle est indépendante dans l'exercice de ses fonctions.
+Les commissaires actuels de la Commission Nationale pour la Protection des Données (CNPD) du Luxembourg sont Mme Tine A. Larsen (Présidente), M. Thierry Lallemang, M. Alain Herrmann, et M. Florent Kling, formant un collège collégial qui supervise l'autorité indépendante chargée de la protection des données. Ils sont accompagnés de commissaires suppléants et sont chargés de garantir le respect des droits fondamentaux dans le traitement des données personnelles. 
 
 ### 
 
