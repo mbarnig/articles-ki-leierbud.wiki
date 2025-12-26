@@ -28,3 +28,10 @@ Les jeunes qui recherchent une formation
 
 ### 42 Luxembourg
 Although operated by the same team, you can think of both as two different entities – the Digital Learning Hub offers short courses that range from several hours up to several weeks, whereas 42 Luxembourg is a full-time, project-based coding school that takes upwards of a year to complete.
+
+### LMDDC
+
+Le Luxembourg Media & Digital Design Center (LMDDC) est un Groupement d’Intérêt Economique (GIE) formé par deux ministères et un centre de recherche.
+
+### Skill Tech Studio
+
