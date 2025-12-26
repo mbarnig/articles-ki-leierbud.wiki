@@ -89,4 +89,7 @@ Les commissaires actuels de la Commission Nationale pour la Protection des Donn�
 Devenir le leader de l'IA au Luxembourg.
 L'intelligence artificielle ne vaut rien sans l'intelligence humaine pour lui donner une direction. Notre rôle est de connecter les deux, avec rigueur, clarté et impact.
 
-PDG & Fondateur : Geoffrey NICHIL
+* Geoffrey NICHIL : PDG & Co-Fondateur 
+* Alexandre Hotton : CTO & Co-Fondateur 
+* Miso Pecirep : COO & Co-Fondateur 
+* Dotty : IA
