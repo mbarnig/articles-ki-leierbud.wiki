@@ -32,6 +32,7 @@ Although operated by the same team, you can think of both as two different entit
 ### LMDDC
 
 Le Luxembourg Media & Digital Design Center (LMDDC) est un Groupement d’Intérêt Economique (GIE) formé par deux ministères et un centre de recherche.
+Le directeur général est Thibaud Latour.
 
 ### Skill Tech Studio
 
