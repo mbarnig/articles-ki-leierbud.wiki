@@ -23,7 +23,8 @@ Les demandeurs d'emploi qui envisagent une réorientation professionnelle vers l
 c)
 Les jeunes qui recherchent une formation
 
-[DLH RTL-PLAY](https://play.rtl.lu/shows/lb/de-magazin/episodes/r/3310017)
+* [Executive Summary](https://github.com/mbarnig/articles-ki-leierbud/blob/main/DLH-Executive-Summary-2.0-FR.pdf)
+* [DLH RTL-PLAY](https://play.rtl.lu/shows/lb/de-magazin/episodes/r/3310017)
 
 ### 42 Luxembourg
 Although operated by the same team, you can think of both as two different entities – the Digital Learning Hub offers short courses that range from several hours up to several weeks, whereas 42 Luxembourg is a full-time, project-based coding school that takes upwards of a year to complete.
