@@ -1,6 +1,7 @@
 ### RESTENA
 
 Les premiers directeurs de RESTENA étaient Théo Duhautpas et Antoine Barthel. Le directeur actuel est Gilles Massen.
+L'équipe de RESTENA se compose de 23 personnes.
 
 ### CTIE
 Le Centre des technologies de l’information de l’État (CTIE) est l’administration luxembourgeoise en charge des services IT pour le gouvernement, les ministères et administrations luxembourgeoises. Il offre un large éventail de services à ses clients auprès de l’administration publique.
