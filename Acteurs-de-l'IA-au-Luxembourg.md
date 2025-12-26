@@ -105,6 +105,10 @@ Les dirigents sont :
 * Pierre Grasset : CCO
 * Anne Reuland : CLRO
 * Stefano Cusca : CIO
+
+
+Pionnier dans le domaine depuis 2005, nous avons acquis une vaste expertise qui nous permet de relever les défis futurs avec confiance.
+
 En tant que membre de la Fédération des Tiers de Confiance du numérique (FnTC), du Club des Prestataires de Services de Confiance (PSCo), de l'ACSEL, l'association de l'économie numérique, ainsi que du Consortium POTENTIAL (qui travaille sur l’EU Digital Identity Wallet), nous nous engageons pleinement dans l'écosystème de confiance numérique dans l'Union européenne.
 
 ### Science Center
