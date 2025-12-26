@@ -49,13 +49,31 @@ Charles-Louis Machuron is a founder and board member.
 Pierre-Yves Lanneau Saint Léger is theb CEO.
 Patrick Kersten is boardc member.
 
+Silicon Luxembourg‘s print magazine offers in-depth stories, interviews, and insights into Luxembourg’s vibrant startup and tech ecosystem, showcasing key players and trends in the industry.
+
+
 ### Université du Luxembourg
 
 
 ### SCRIPT
+Le SCRIPT (Service de Coordination de la Recherche et de l’Innovation pédagogiques et technologiques) est un des moteurs principaux de développement du domaine de l’éducation au Luxembourg. Il est chargé de mettre en œuvre les priorités de la politique éducative et de contribuer ainsi au développement de la qualité scolaire.
 
+Le SCRIPT est une entité du [ministère de l’Éducation nationale, de l’Enfance et de la Jeunesse](http://www.men.public.lu/home/index.html) (MENJE). Il a été créé par la loi du 7 octobre 1993 et restructuré par les lois du 6 février 2009 et du 14 mars 2017.
+
+Afin de pouvoir répondre à toutes ses missions, le SCRIPT est organisé en cinq divisions ayant des champs d’action spécifiques :
+
+Le directeur du Script est Luc Weis.
+Les responsdables des divisions sont : 
+
+Division de l’innovation pédagogique et technologique : Daniela Hau
+Division de la coordination d’initiatives et de programmes pédagogiques : Luc Belling
+Division du développement du curriculum : Halldor Halldorsson
+Division du développement de matériels didactiques : Élaboration de matériel didactique : Da Silva Castanheira
+Division du développement de matériels didactiques : Unité de production et de distribution : Dirk Sumkötter
+Division du traitement de données sur la qualité de l’encadrement et de l’offre scolaire et éducative : Elisa Mazzucato
 
 ### CNPD
+
 La Commission nationale pour la protection des données (CNPD) est un établissement public indépendant doté de la personnalité juridique. Elle jouit de l’autonomie financière et administrative.
 Elle est chargée de vérifier la légalité des fichiers et de toutes collectes, utilisations et transmissions de renseignements concernant des individus identifiables et doit assurer dans ce contexte le respect des libertés et droits fondamentaux des personnes physiques, notamment de leur vie privée.
 
