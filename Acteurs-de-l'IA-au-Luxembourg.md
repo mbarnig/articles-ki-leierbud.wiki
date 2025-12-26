@@ -72,6 +72,8 @@ Division du développement de matériels didactiques : Élaboration de matériel
 Division du développement de matériels didactiques : Unité de production et de distribution : Dirk Sumkötter
 Division du traitement de données sur la qualité de l’encadrement et de l’offre scolaire et éducative : Elisa Mazzucato
 
+Le total du personnel du SCRIPT présenté sur so0n site web s'élève à 152 personnes
+
 ### CNPD
 
 La Commission nationale pour la protection des données (CNPD) est un établissement public indépendant doté de la personnalité juridique. Elle jouit de l’autonomie financière et administrative.
