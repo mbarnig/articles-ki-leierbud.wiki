@@ -84,5 +84,9 @@ Sont également nommés quatre membres suppléants. Les membres suppléants sont
 La CNPD fonctionne sous forme d'un établissement public sous tutelle du Ministre ayant dans ses attributions la protection des données (actuellement Madame Elisabeth Margue, Ministre déléguée auprès du Premier ministre, chargée des Médias et de la Connectivité). Toutefois elle est indépendante dans l'exercice de ses fonctions.
 Les commissaires actuels de la Commission Nationale pour la Protection des Données (CNPD) du Luxembourg sont Mme Tine A. Larsen (Présidente), M. Thierry Lallemang, M. Alain Herrmann, et M. Florent Kling, formant un collège collégial qui supervise l'autorité indépendante chargée de la protection des données. Ils sont accompagnés de commissaires suppléants et sont chargés de garantir le respect des droits fondamentaux dans le traitement des données personnelles. 
 
-### 
+### Dotika
+* [Dotika](https://dotika.ai/fr)
+Devenir le leader de l'IA au Luxembourg.
+L'intelligence artificielle ne vaut rien sans l'intelligence humaine pour lui donner une direction. Notre rôle est de connecter les deux, avec rigueur, clarté et impact.
 
+PDG & Fondateur : Geoffrey NICHIL
