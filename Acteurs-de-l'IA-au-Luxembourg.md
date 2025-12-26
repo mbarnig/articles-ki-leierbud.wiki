@@ -99,7 +99,7 @@ L'intelligence artificielle ne vaut rien sans l'intelligence humaine pour lui do
 
 ### Luxtrust
 Les actionnaires de Luxtrust sont POST Luxembourg et Luxtrust Development S.A.
-Les dirigents sont :
+Les dirigeants sont :
 * Fabrice Aresu : CEO
 * Walter Boulain : CFO
 * Pierre Grasset : CCO
