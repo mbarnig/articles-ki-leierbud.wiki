@@ -24,12 +24,19 @@ La première personnalité désignée par la magazine était Charles Lindbergh, 
 Pour montrer la diversité des nominations, j'ai sélectionné les exemples suivants dans la longue liste des personnes retenues par Time :
 
 1960 : 15 scientifiques américains
+
 1966 : les jeunes de la génération Baby-Boomer
+
 1982 : l'ordinateur
+
 1988 : notre planète, la Terre
+
 1999 : Jeff Bezos
+
 2006 : vous internautes, les créateurs sur le web
+
 2010 : Marc Zuckerberg
+
 2021 : Elon Musk
 
 Fin 2025, Time a annoncé qu’il reconnaissait l’impact sismique de l’intelligence artificielle en désignant les «Architectes de l’IA» comme Personnalité de l’année 2025. Cette reconnaissance reflète la manière dont la technologie est devenue, cette année, pratiquement incontournable dans presque tous les aspects de la vie américaine, de son influence sur l’éducation aux craintes de perturbations massives dans de nombreux secteurs industriels.
@@ -39,12 +46,19 @@ Fin 2025, Time a annoncé qu’il reconnaissait l’impact sismique de l’intel
 Bien que le magazine précise chaque année que la nomination d'une Personnalité de l'année ne constitue ni un honneur ni une approbation, mais la reconnaissance de la figure qui a le plus marqué ou influencé l’actualité, nos vies et notre culture pendant l'année en cours, en bien comme en mal, je me permets d'inclure les huit architectes de l'IA désignés dans la présente galerie d'honneur de la KI-Léierbud. Il s'agit des lauréats suivants :  
 
 Mark Zuckerberg : CEO de META
+
 Lisa Su : CEO de AMD (Advanced Micron Devices)
+
 Elon Musk : Fondateur de xAI
+
 Jenson Huang : CEO de Nvidia
+
 Sam Altman : CEO de OpenAI
+
 Demis Hassabis : Co-Fondatauer et CEO de Google Deepmind
+
 Dario Amodei : 
+
 Fei-Fei Li : 
 
 Mark Zuckerberg et Elon Musk étaient désignés individuellement comme Personnalités des années 2010 et 2021. Demis Hassabis est 
