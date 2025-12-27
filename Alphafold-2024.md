@@ -6,7 +6,9 @@ Demis Hassabis est un chercheur britannique en intelligence artificielle, entrep
 Après des études à l’Université de Cambridge et un parcours combinant neurosciences cognitives et informatique, il cofonde DeepMind, initialement connu pour ses succès en IA de jeu. Cependant, c’est avec AlphaFold que Hassabis transforme la recherche biomédicale en permettant des prédictions de structures protéiques qui auraient pris des années en laboratoire. 
 
 Son Prix Nobel 2024 reconnaît non seulement l’impact scientifique d’AlphaFold, mais aussi la manière dont l’intelligence artificielle repousse les frontières de la chimie, de la biologie structurale et de la découverte de médicaments.
+
 ---------
+
 🎓 John M. Jumper
 (né en 1985)
 Prix Nobel de chimie 2024
@@ -15,7 +17,9 @@ John Michael Jumper est un chimiste et informaticien américain, directeur de re
 Formé aux universités Vanderbilt, Cambridge et Chicago, Jumper a appliqué des techniques d’apprentissage automatique rigoureux pour résoudre l’un des problèmes les plus persistants de la biologie : la prédiction de la structure des protéines. Son travail est devenu un pilier fondamental du domaine, permettant de comprendre la structure protéique à l’échelle mondiale. 
 
 Aux côtés de Demis Hassabis, il reçoit en 2024 le Prix Nobel de chimie pour « la prédiction des structures protéiques », une avancée qui bouleverse la science des protéines et de la conception de médicaments.
+
 ---------
+
 🎓 David Baker
 (né en 1962)
 Prix Nobel de chimie 2024
