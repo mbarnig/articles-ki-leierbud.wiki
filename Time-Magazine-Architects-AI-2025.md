@@ -10,7 +10,9 @@ Time has been recognizing its Person of the Year since 1927, though it started o
 Time announced en 2025 that it has recognized AI’s seismic impact by naming [the “Architects of AI” as its 2025 Person of the Year]. The recognition reflects how the technology seemingly became inescapable this year in just about any aspect of American life, from its impact on education to fears of mass industry disruption.
 
 “This is the year we feel like the people who were designing, imagining and building artificial intelligence stopped debating about how to create this technology and started racing to deploy it, and there are enormous consequences for society.
+
 ---------
+
 Les architectes de l'IA, personnalités du magazine Time en 2025 
 
 Chaque année, le magazine Time désigne sa Personnalité de l’année. Cette distinction peut être attribuée à une personne, à un groupe ou même à un objet ayant profondément influencé le monde au cours de l’année écoulée.
