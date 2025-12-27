@@ -149,12 +149,12 @@ Cette décision reflète la nature collective, multidimensionnelle et systémiqu
 
 Les deux couvertures ont été pensées comme complémentaires. Comme la génération d'images de couvertures par IA n'a pas produit de résultats satisfaisants, deux artistes distincts ont été chargés de créer des illustrations. Elles sont volontairement stylisées et évitent le réalisme photographique pour souligner que l’IA est une construction humaine collective, issue de visions, de choix et de responsabilités.
 
-Première couverture – Les dirigeants et bâtisseurs industriels
+📰 Première couverture – Les dirigeants et bâtisseurs industriels
 
 Elle met en scène les huit figures emblématiques du déploiement à grande échelle de l’IA présntées ci-avant: dirigeants de grandes entreprises technologiques, responsables de plateformes, fabricants de matériel et promoteurs de modèles génératifs.
 Cette couverture symbolise la puissance économique, industrielle et infrastructurelle de l’IA, ainsi que son intégration rapide dans la vie quotidienne. Elle a été réalisée comme peinture par l'artiste américain Jason Seiler à l'image de la célèbre photographie «Lunch atop a Skyscraper» à Charles Clyde Ebbets, prise en 1932 pendant la construction du RCA Building, qui est le principal bâtiment du Rockefeller Center.
 
-Deuxième couverture – Les architectes scientifiques et éthiques
+📰 Deuxième couverture – Les architectes scientifiques et éthiques
 
 La seconde couverture montre la construction d'un édifice sous forme des lettres AI. L'illustration a été réalisée par le graphiste britannique Peter Crowther. Sur la scène du chantier ont voit une multitude de personnes : ingénieurs, chercheurs, concepteurs, penseurs
 travailleurs, utilisateurs, décideurs visibles et invisibles, scientifiques, fondateurs de laboratoires de recherche et défenseurs d’une IA responsable.
