@@ -77,28 +77,51 @@ Fei-Fei Li
 ----------
 
 🎓 Mark Zuckerberg
+
 (né en 1984)
+
 Entrepreneur américain, fondateur et dirigeant de Meta, Mark Zuckerberg a façonné l’architecture sociale du numérique mondial. En 2025, son rôle dans l’orientation stratégique des plateformes sociales, de la réalité virtuelle et de l’intelligence artificielle générative a profondément influencé la manière dont des milliards d’individus communiquent, s’informent et interagissent.
+
 🎓 Lisa Su
+
 (née en 1969)
+
 Ingénieure et dirigeante américaine, Lisa Su est la présidente-directrice générale d’AMD. Elle a joué un rôle central dans la renaissance des semi-conducteurs haute performance, indispensables à l’essor de l’IA moderne. En 2025, son leadership incarne le lien stratégique entre matériel informatique, souveraineté technologique et puissance de calcul mondiale.
+
 🎓 Elon Musk
+
 (né en 1971)
+
 Entrepreneur visionnaire et controversé, Elon Musk influence simultanément l’IA, l’aérospatial, l’automobile et les réseaux sociaux. En 2025, ses prises de position et ses entreprises ont contribué à intensifier les débats mondiaux sur la gouvernance de l’intelligence artificielle, la liberté d’expression et les risques systémiques liés aux technologies émergentes.
+
 🎓 Jensen Huang
+
 (né en 1963)
+
 Fondateur et PDG de NVIDIA, Jensen Huang est l’un des architectes matériels de la révolution de l’IA. Ses processeurs graphiques sont devenus l’infrastructure invisible de l’apprentissage profond. En 2025, son influence symbolise le pouvoir stratégique du calcul intensif dans l’économie mondiale et la recherche scientifique.
+
 🎓 Sam Altman
+
 (né en 1985)
+
 Dirigeant américain et PDG d’OpenAI, Sam Altman est l’une des figures centrales de la démocratisation des modèles de langage de grande échelle. En 2025, il incarne les tensions entre innovation rapide, régulation, sécurité et transformation du travail induites par l’IA générative à l’échelle planétaire.
+
 🎓 Demis Hassabis
+
 (né en 1976)
+
 Chercheur britannique en intelligence artificielle et neurosciences, cofondateur de DeepMind, Demis Hassabis est reconnu pour avoir démontré que l’IA pouvait résoudre des problèmes scientifiques fondamentaux. En 2025, son influence s’étend de la biologie à la chimie, illustrant l’impact direct de l’IA sur la connaissance humaine.
+
 🎓 Dario Amodei
+
 (né en 1983)
+
 Chercheur et entrepreneur américain, cofondateur et PDG d’Anthropic, Dario Amodei est l’une des voix majeures de la sécurité de l’IA. En 2025, son travail met l’accent sur la conception de systèmes puissants mais contrôlables, soulignant la responsabilité éthique des architectes de l’intelligence artificielle.
+
 🎓 Fei-Fei Li
+
 (née en 1976)
+
 Scientifique sino-américaine et professeure à Stanford, Fei-Fei Li est une pionnière de la vision par ordinateur et de l’IA centrée sur l’humain. En 2025, elle représente une approche humaniste de l’IA, intégrant éthique, diversité et compréhension du monde réel dans le développement des systèmes intelligents.
 
 📌 Ensemble, ces huit personnalités incarnent ce que Time a qualifié d’« Architectes de l’IA » : des figures dont les décisions, inventions et visions ont façonné en 2025 non seulement la technologie, mais aussi la société, l’économie et la culture mondiales.
