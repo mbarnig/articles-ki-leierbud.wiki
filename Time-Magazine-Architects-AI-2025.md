@@ -168,18 +168,22 @@ le caractère collectif et systémique de l’IA,
 l’interdépendance entre science, industrie, travail et société,
 le fait que l’IA façonne - et est façonnée par - des millions de personnes, pas seulement des dirigeants célèbres.
 
-📍 Où se trouvent les deux pages de couverture ?
+📍 Publication des deux pages de couverture de Time
 
-Dans l’édition imprimée de Time :
+📌 Publication papier (édition imprimée)
 
 Les deux couvertures existent sous forme de deux versions distinctes du même numéro, distribuées selon les marchés et les abonnements. Chaque exemplaire ne comporte qu’une seule couverture, mais l’ensemble constitue un diptyque éditorial.
 
-Sur les plateformes numériques de Time :
+📌 Publication numérique (sites web et plateformes)
+
 Les deux couvertures sont publiées et archivées sur le site officiel et les canaux numériques du magazine, où elles sont présentées comme un ensemble cohérent, accompagnées de dossiers explicatifs et de portraits des personnalités sélectionnées.
 
-📌 Sens éditorial
+📌 Publication sur les réseaux sociaux (communication)
 
-Par ce choix, Time affirme que l’IA n’est pas l’œuvre d’un inventeur isolé, mais le résultat d’un écosystème global, mêlant science, industrie, capital, éthique et pouvoir politique.
+Les deux visuels sont diffusés sur les réseaux parfois alternativement, parfois en les opposant volontairement.
+L'objectif est de susciter le débat et de montrer que l’IA est à la fois :
+dirigée par quelques figures visibles,
+construite par un écosystème beaucoup plus large.
 
 Les deux couvertures fonctionnent ainsi comme une lecture en miroir de la révolution technologique de 2025.
 
