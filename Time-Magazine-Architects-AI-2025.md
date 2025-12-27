@@ -126,6 +126,50 @@ Scientifique sino-américaine et professeure à Stanford, Fei-Fei Li est une pio
 
 📌 Ensemble, ces huit personnalités incarnent ce que Time a qualifié d’«Architectes de l’IA» : des figures dont les décisions, inventions et visions ont façonné en 2025 non seulement la technologie, mais aussi la société, l’économie et la culture mondiales.
 
-
-
 ----------
+
+Time's first cover pays homage to the “Lunch atop a Skyscraper’ image.
+
+Painting by Jason Seiler
+
+With Time’s first cover for 2025 Person of the Year, digital painter Jason Seiler nods to the famous “Lunch atop a Skyscraper” photograph from 1932, this time depicting the eight tech leaders.
+
+A second cover from Time depicts the letters “AI” under construction.
+
+Illustration by Peter Crowther 
+
+-------------
+
+Résumé : les deux couvertures Time «Architects of AI – 2025»
+
+En 2025, le magazine Time a choisi une approche éditoriale exceptionnelle en publiant deux pages de couverture distinctes pour illustrer sa désignation des Architectes de l’intelligence artificielle comme Personnalités de l’année.
+Cette décision reflète la nature collective, multidimensionnelle et systémique de l’impact de l’IA : aucune figure unique ne pouvant incarner à elle seule la transformation en cours.
+
+🎨 La conception des deux couvertures
+
+Les deux couvertures ont été pensées comme complémentaires :
+
+Première couverture – Les dirigeants et bâtisseurs industriels
+
+Elle met en scène des figures emblématiques du déploiement à grande échelle de l’IA : dirigeants de grandes entreprises technologiques, responsables de plateformes, fabricants de matériel et promoteurs de modèles génératifs.
+Cette couverture symbolise la puissance économique, industrielle et infrastructurelle de l’IA, ainsi que son intégration rapide dans la vie quotidienne.
+
+Deuxième couverture – Les architectes scientifiques et éthiques
+La seconde couverture est consacrée aux chercheurs, concepteurs et penseurs de l’IA : scientifiques, fondateurs de laboratoires de recherche et défenseurs d’une IA responsable.
+Elle représente la dimension intellectuelle, scientifique et morale de l’intelligence artificielle, soulignant les enjeux de connaissance, de sécurité et d’impact sociétal.
+Les illustrations, volontairement stylisées, évitent le réalisme photographique pour souligner que l’IA est une construction humaine collective, issue de visions, de choix et de responsabilités.
+
+📍 Où se trouvent les deux pages de couverture ?
+
+Dans l’édition imprimée de Time :
+
+Les deux couvertures existent sous forme de deux versions distinctes du même numéro, distribuées selon les marchés et les abonnements. Chaque exemplaire ne comporte qu’une seule couverture, mais l’ensemble constitue un diptyque éditorial.
+
+Sur les plateformes numériques de Time :
+Les deux couvertures sont publiées et archivées sur le site officiel et les canaux numériques du magazine, où elles sont présentées comme un ensemble cohérent, accompagnées de dossiers explicatifs et de portraits des personnalités sélectionnées.
+
+📌 Sens éditorial
+
+Par ce choix, Time affirme que l’IA n’est pas l’œuvre d’un inventeur isolé, mais le résultat d’un écosystème global, mêlant science, industrie, capital, éthique et pouvoir politique.
+
+Les deux couvertures fonctionnent ainsi comme une lecture en miroir de la révolution technologique de 2025.
