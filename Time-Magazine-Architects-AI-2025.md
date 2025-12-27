@@ -140,24 +140,33 @@ Illustration by Peter Crowther
 
 -------------
 
-Résumé : les deux couvertures Time «Architects of AI – 2025»
+Deux couvertures Time «Architects of AI – 2025»
 
-En 2025, le magazine Time a choisi une approche éditoriale exceptionnelle en publiant deux pages de couverture distinctes pour illustrer sa désignation des Architectes de l’intelligence artificielle comme Personnalités de l’année.
+Le magazine Time a choisi une approche éditoriale exceptionnelle en publiant deux pages de couverture distinctes pour illustrer sa désignation des Architectes de l’intelligence artificielle comme Personnalités de l’année.
 Cette décision reflète la nature collective, multidimensionnelle et systémique de l’impact de l’IA : aucune figure unique ne pouvant incarner à elle seule la transformation en cours.
 
 🎨 La conception des deux couvertures
 
-Les deux couvertures ont été pensées comme complémentaires :
+Les deux couvertures ont été pensées comme complémentaires. Comme la génération d'images de couvertures par IA n'a pas produit de résultats satisfaisants, deux artistes distincts ont été chargés de créer des illustrations. Elles sont volontairement stylisées et évitent le réalisme photographique pour souligner que l’IA est une construction humaine collective, issue de visions, de choix et de responsabilités.
 
 Première couverture – Les dirigeants et bâtisseurs industriels
 
-Elle met en scène des figures emblématiques du déploiement à grande échelle de l’IA : dirigeants de grandes entreprises technologiques, responsables de plateformes, fabricants de matériel et promoteurs de modèles génératifs.
-Cette couverture symbolise la puissance économique, industrielle et infrastructurelle de l’IA, ainsi que son intégration rapide dans la vie quotidienne.
+Elle met en scène les huit figures emblématiques du déploiement à grande échelle de l’IA présntées ci-avant: dirigeants de grandes entreprises technologiques, responsables de plateformes, fabricants de matériel et promoteurs de modèles génératifs.
+Cette couverture symbolise la puissance économique, industrielle et infrastructurelle de l’IA, ainsi que son intégration rapide dans la vie quotidienne. Elle a été réalisée comme peinture par l'artiste américain Jason Seiler à l'image de la célèbre photographie «Lunch atop a Skyscraper» à Charles Clyde Ebbets, prise en 1932 pendant la construction du RCA Building, qui est le principal bâtiment du Rockefeller Center.
 
 Deuxième couverture – Les architectes scientifiques et éthiques
-La seconde couverture est consacrée aux chercheurs, concepteurs et penseurs de l’IA : scientifiques, fondateurs de laboratoires de recherche et défenseurs d’une IA responsable.
-Elle représente la dimension intellectuelle, scientifique et morale de l’intelligence artificielle, soulignant les enjeux de connaissance, de sécurité et d’impact sociétal.
-Les illustrations, volontairement stylisées, évitent le réalisme photographique pour souligner que l’IA est une construction humaine collective, issue de visions, de choix et de responsabilités.
+
+La seconde couverture montre la construction d'un édifice sous forme des lettres AI. L'illustration a été réalisée par le graphiste britannique Peter Crowther. Sur la scène du chantier ont voit une multitude de personnes : ingénieurs, chercheurs, concepteurs, penseurs
+travailleurs, utilisateurs, décideurs visibles et invisibles, scientifiques, fondateurs de laboratoires de recherche et défenseurs d’une IA responsable.
+
+est consacrée aux chercheurs, concepteurs et penseurs de l’IA : scientifiques, fondateurs de laboratoires de recherche et défenseurs d’une IA responsable. Elle représente la dimension intellectuelle, scientifique et morale de l’intelligence artificielle, soulignant les enjeux de connaissance, de sécurité et d’impact sociétal.
+
+Cette couverture transmet une idée fondamentale : L’IA n’est pas l’œuvre de quelques stars, mais d’un écosystème humain massif.
+
+Elle insiste sur :
+le caractère collectif et systémique de l’IA,
+l’interdépendance entre science, industrie, travail et société,
+le fait que l’IA façonne - et est façonnée par - des millions de personnes, pas seulement des dirigeants célèbres.
 
 📍 Où se trouvent les deux pages de couverture ?
 
@@ -173,3 +182,7 @@ Les deux couvertures sont publiées et archivées sur le site officiel et les ca
 Par ce choix, Time affirme que l’IA n’est pas l’œuvre d’un inventeur isolé, mais le résultat d’un écosystème global, mêlant science, industrie, capital, éthique et pouvoir politique.
 
 Les deux couvertures fonctionnent ainsi comme une lecture en miroir de la révolution technologique de 2025.
+
+-----------
+
+
