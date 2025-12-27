@@ -124,6 +124,8 @@ Chercheur et entrepreneur américain, cofondateur et PDG d’Anthropic, Dario Am
 
 Scientifique sino-américaine et professeure à Stanford, Fei-Fei Li est une pionnière de la vision par ordinateur et de l’IA centrée sur l’humain. En 2025, elle représente une approche humaniste de l’IA, intégrant éthique, diversité et compréhension du monde réel dans le développement des systèmes intelligents.
 
-📌 Ensemble, ces huit personnalités incarnent ce que Time a qualifié d’« Architectes de l’IA » : des figures dont les décisions, inventions et visions ont façonné en 2025 non seulement la technologie, mais aussi la société, l’économie et la culture mondiales.
+📌 Ensemble, ces huit personnalités incarnent ce que Time a qualifié d’«Architectes de l’IA» : des figures dont les décisions, inventions et visions ont façonné en 2025 non seulement la technologie, mais aussi la société, l’économie et la culture mondiales.
+
+
 
 ----------
