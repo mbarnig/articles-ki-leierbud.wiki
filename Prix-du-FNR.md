@@ -16,4 +16,16 @@
 * Magdalena Calususka
 * Tom Wirtz
 * Gea Guerrium
-* 
+* Christine Schillig
+* Reyko Krüger
+* Susanna Siebentritt
+* Enrico Benetto
+* Christiane Hilger
+* Patrick Choquet
+* Laurent Pfister
+* Paul Wilmes
+* Christian Schultz
+* Sonja Kmec
+* Peter Y A Ryan
+* Jan Lagerwell
+
