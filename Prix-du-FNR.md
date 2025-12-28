@@ -12,20 +12,20 @@
 * [Djamila Aouada](https://www.linkedin.com/in/djamilaaouada/)  SnT Deputy Director
 * [Ludivine Martin](https://www.linkedin.com/in/ludivine-martin-69374b67/)  LISER
 * [Guy Berchem](https://www.linkedin.com/in/guy-berchem-403313a/)  CHL , LIH
-* Andreas Fickers
-* Magdalena Calususka
-* Tom Wirtz
-* Gea Guerrium
+* [Andreas Fickers](https://www.linkedin.com/in/andreas-fickers-63678285/)  Uni.lu / C2DH
+* [Magdalena Calusinska](https://www.linkedin.com/in/magdalena-calusinska-21052642/)  LIST
+* [Tom Wirtz](https://www.linkedin.com/in/tom-wirtz-76021480/)  LIST
+* [Gea Guerriero](https://www.linkedin.com/in/gea-guerriero-552b6751/)  LIST
 * Christine Schillig
 * Reyko Krüger
 * Susanna Siebentritt
-* Enrico Benetto
-* Christiane Hilger
-* Patrick Choquet
-* Laurent Pfister
-* Paul Wilmes
-* Christian Schultz
-* Sonja Kmec
-* Peter Y A Ryan
-* Jan Lagerwell
+* [Enrico Benetto](https://www.linkedin.com/in/enricobenetto/)  LIST
+* [Christiane Hilger](https://www.linkedin.com/in/christiane-hilger-948930155/)  LIH
+* [Patrick Choquet](https://www.linkedin.com/in/patrick-choquet-80034833/)  LIST
+* [Laurent Pfister](https://www.linkedin.com/in/laurent-pfister-99a0617a/)  LIST
+* [Paul Wilmes](https://www.linkedin.com/in/paul-wilmes-55516015/)  Uni.lu
+* [Christian Schultz](https://www.linkedin.com/in/schulzcf1/)  Uni.lu
+* [Sonja Kmec](https://www.linkedin.com/in/sonja-kmec-9487898/)  Uni.lu
+* [Peter Y A Ryan](https://www.linkedin.com/in/peter-y-a-ryan-6a29533/)  Uni.lu
+* [Jan Lagerwall](https://www.linkedin.com/in/jan-lagerwall-157028a/)  Uni.lu
 
