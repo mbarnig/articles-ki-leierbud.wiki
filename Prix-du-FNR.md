@@ -3,7 +3,7 @@
 ### 25 examples of research with impact
 #### Leaders
 
-* Dr Brenner
+* [Dirk Brenner](https://www.linkedin.com/in/dirk-brenner-26013975/)
 *
 * Yves le Traon
 * Philippe von Kerm
