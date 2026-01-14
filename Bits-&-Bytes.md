@@ -34,13 +34,26 @@ En ce qui concerne la taille des animaux, le plus long est la baleine bleue qui 
 La classification par taille est plus complexe à présenter dans un diagramme du fait que l'échelle s'étend de 0,1 mm jusqu'à 30 mètres.
 Il faut donc utiliser une échelle logarithmique, car l'échelle linéaire serait illisible.
 
-Comme il y a de nombreux animaux qui ont le même nombre de membres et les mêmes tailles, la classification est insuffisante pour distinguer toutes les espèces. On va introduire une troisième caractéristique, par exemple la longueur de vie. Elle varie de quelques heures pour certains insectes jusqu`à 190 ans pour les tortues géantes.
+Comme il y a de nombreux animaux qui ont le même nombre de membres et les mêmes tailles, la classification est insuffisante pour distinguer toutes les espèces. On va introduire une troisième caractéristique, par exemple la longueur de vie. Elle varie de quelques heures pour certains insectes aquatiques jusqu`à 190 ans pour les tortues géantes. Pour la représentation il faut donc également une échelle logarithmique.
 
 J'ai demandé au générateur d'images de dresser un diagramme avec ces trois axes 
 
 image
 
+---------
+Prière de dresser un diagramme de classification d'animaux avec trois axes.
+L'axe vertical x est échelonnée linéairement de 0 à 14. Elle indique le nombre de membres des animaux.
+L'axe horizontal y est échelonnée logarithmiquement de 0,1 millimètres jusquà 30 mètres. Elle indique la taille des animaux.
+L'axe perpendiculaire z est échelonnée logarithmiquement d'une heure jusqu'à 200 ans. Elle indique la durée de vie des animaux.
+Les animaux suivants sont à inclure dans les positions adéquates dans le diagramme.
+Un éléphant aux coordinats x=5 y=6 z=50
+Un chien aux coordinats x=4 y= 0,5 z=12
+Un perroquet aux coordinats x=2 y=0,2 z=60
+Un serpent aux coordinats x=0 y=1 z=15
 
+prière d'ajouter les animaux suivants et de présenter les 3 diagrammes 2D et le diagramme 3D sur une page :
+Une baleine bleue x=0 y=30 z=90
+Un caméléon nain X=4 y=0,015 z=3
 
 
 * exemples de Cedric Lothritz et de ..
