@@ -11,9 +11,34 @@ Ce protocole de communication entre les deux joueurs est basé uniquement sur de
 
 Les huit positions sur un carré du plateau de jeu forment un byte (octet). Les trois bytes correspondants aux trois carrés sont par exemple suffisant pour décrire un pixel d'une image numérique avec les trois couleurs fondamentales (RGB = rouge, vert, bleu).
 
-Il importe de retenir que non seulement les deux états d'un bit jouent un rôle dans un processus informatique, mais également le temps. Dans le présent exemple il s'agit d'un protocole de communication lent avec des vitesses de 1 bit par plusieurs secondes. Évidemment le calcul de la réaction de l'ordinateur est plus rapide ce qui est visible dans la vidéo d'animation.
+Il importe de retenir que non seulement les deux états d'un bit jouent un rôle dans un processus informatique, mais également le temps. Dans le présent exemple il s'agit d'un protocole de communication lent avec des vitesses de 1 bit par plusieurs secondes. Évidemment le calcul de la réaction de l'ordinateur est plus rapide, ce qui est visible dans la vidéo d'animation.
 
 Dans les protocoles de communication entre hommes et machines d'une application IA contemporaine on utilise aoujourd'hui des vitesses de plusieurs milliards de bits par seconde.
+
+Maintenant que les bits reposent sur des fondations solides dans les cerveaux des lecteurs, il convient d'expliquer comment ils sont utilisés pour représenter des objets du monde réel dans les cerveaux de l'IA. Nous allons prendre comme exemple des animaux. Nous allons les classer d'abord suivant deux caractéristiques : 
+* le nombre de membres (pieds ou bras), exprimé en unités
+* la taille (longueur), exprimée en mètres
+Comme nous avons appris comment les nombres décimaux peuvent être représentés par des bits, je vais retourner au système décimal pour simplifier la représentation de la classification dans le diagramme qui suit.
+
+La majorité des animaux a 4 pieds. Certains animaux comme les serpents n'ont pas de membres. Dans le cas des oiseaux et des poissons c'est ambiguë. Est-ce que les ailes et les nageoires sont des membres? À vous de décider. J'ai classé les oiseaux commes animaux avec 2 pieds et les poissons commes animaux sans pieds. Et les escargots et verres de terre. Je considère que leur corps entier constitue un pied unique. Pour les insectes il faut bien savoir compter. Il y en a beaucoup qui ont six pieds. Bien que le mille-pattes n'a pas mille pieds, je risque de dépasser l'échelle du diagramme si je mets le nombre exact. Je souhaite donc introduire un seuil. Comme les poulpes ont huit bras et les calamars même dix, le seuil doit ête supérieur pour pouvoir différencier les nautiles et les insectes. J'ai fixé le seuil à 14. Je ne connais pas d'animaux qui ont trois membres, mais chez les invertébrés, comme les étoiles de mer, le nombre de tentacules peut être impair. Je suis en outre d'avis que le trompe d'un éléphant est un membre et je lui accorde donc cinq points.
+
+En ce qui concerne la taille des animaux, le plus long est la baleine bleue qui peut dépasser 30 mètres. Les animaux les plus petits sont relevés dans la liste qui suit :  
+
+* Crustacé microscopique (rotifère) : 0,1 mm
+* Guêpe féerique (Mymaridae) : 0,15 mm
+* 🐸 Grenouille Paedophryne amauensis : 7 mm
+* 🐟 Poisson Paedocypris : 8 mm
+* 🦎 Caméléon nain (Brookesia micra) : 15 mm
+* Chauve-souris bourdon : 30 mm
+ 
+La classification par taille est plus complexe à présenter dans un diagramme du fait que l'échelle s'étend de 0,1 mm jusqu'à 30 mètres.
+Il faut donc utiliser une échelle logarithmique, car l'échelle linéaire serait illisible.
+
+Comme il y a de nombreux animaux qui ont le même nombre de membres et les mêmes tailles, la classification est insuffisante pour distinguer toutes les espèces. On va introduire une troisième caractéristique, par exemple la longueur de vie. Elle varie de quelques heures pour certains insectes jusqu`à 190 ans pour les tortues géantes.
+
+J'ai demandé au générateur d'images de dresser un diagramme avec ces trois axes 
+
+image
 
 
 
