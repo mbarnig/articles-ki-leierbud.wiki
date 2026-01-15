@@ -71,7 +71,18 @@ La figure suivante montre un exemple de représentation d'un objet réel dans le
 
 image
 
+### Vecteur
 On appelle cette représentation un vecteur avec des nombres fractionnaires, c'est à dire des valeurs réelles comprises dans l'intervalle continue entre 0 et 1. Ces valeurs jouent un rôle fondamentale dans la modélisation, l'apprentissage et la prise de décision automatique.
+
+Dans les réseaux de neurones artificiels, par exemple, les poids synaptiques sont des nombres fractionnaires. Ils représentent l’importance relative des connexions entre neurones et sont ajustés progressivement lors de l’apprentissage. De petites variations fractionnaires de ces poids permettent au modèle d’améliorer sa précision de manière fine et progressive.
+
+Dans la pratique informatique, ces nombres fractionnaires sont représentés en virgule flottante ou parfois en virgule fixe, selon les contraintes matérielles. Les formats à précision réduite (comme le float16 ou les représentations sur 8 bits) sont de plus en plus utilisés en IA afin de diminuer la consommation mémoire et énergétique, tout en conservant des performances acceptables. Cette approche est essentielle pour le déploiement de l’IA sur des systèmes embarqués ou mobiles.
+
+Dans notre cas ce vecteur présente un animal. 
+
+image
+
+À vous de deviner s'il s'agit d'un chien, d'un loup ou d'un mille-pattes. Comme je ne suis pas à l'origine de la classification, je ne le sais pas. Mais il convient que je vous explique le lien entre les nombres fractionnaires dans le vecteur et les nombre réels dans notre tableau des animaux. Pour le zéro c'est facile. Zéro pieds s'écrit zéro dans les deux cas. Pour le seuil supérieur, le un, on l'associe à la valeur maximale des paramètres du tableau. Pour les pieds, 1 veut dire supérieur ou égal à 14, le seuil défini pour le mille-pattes. Pour la longueur, 1 signifie supérieur ou égal à 30, la taille de la baleine bleue. Et pour la durée, 1 se réfère aux tortues géantes avec une durée de vie de 190 années, où plus. Et pour les valeurs intermédiaires de tous les animaux il faut calculer 
 
 
 ---------
