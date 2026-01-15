@@ -99,6 +99,8 @@ Pour le cas concret de notre tableau initial, la matrice se présente comme suit
 [
 [
 
+### Tenseurs
+
 Si on souhaite ajouter d'autres classes, par exemple les plantes et les lauréats du prix Nobel, on utilise un empilement de matrices. Ce schéma mental s'appelle un tenseur 3D.
 
 [ matrice des animaux ],
@@ -109,6 +111,42 @@ Un tel schéma reste compréhensible pour le commun des humains. Mais si on gén
 
 On peut se demander pourquoi faut il étendre les tenseurs à des dimensions multiples. Jusqu'à présent les objets que nous avons classifié appartiennent tous à des organismes vivants. Si on ajoute des objets non-organiques, par exemple des objets matériels comme des bâtiments et des moyens de transport, ainsi que des objets immatériels comme des formules mathématiques, la physique, la chimie et le codage informatique, on arrive rapidement à un nombre élevé de dimensions supplémentaires, car ces objets sont tous caractérisés par d'autres paramètres.
 
+En outre il faut adapter la représentation numérique au type de l'IA. Pour la vision et la reconnaissance d'images on utilise des configurations différentes de celles requises pour la reconnaissance ou la synthèse vocale, respectivement pour la traduction de textes.
+
+Vouloir décrire en détail tous les cas qui peuvent se présenter dépasserait largement le cadre du portail KI-Léierbud.
+
+Sur la prochaine page je vais donc me limiter à présenter seulement la représentation numérique d'objets dans le cerveau d'une deuxième classe d'applications IA, mais pas la moindre: les modèles IA de langage LLM (Large Language Model).
+
+## Présentation des éléments de langage dans les LMMs
+
+L'article "Est-ce que l'IA atteint le niveau C2 du test de langue luxembourgeoise?" introduit le concept des LLMs dans le cas particulier de la langue luxembourgeoise. Ci-après nous allons analyser la chaîne linguistique et la hiérarchie symbolique des langues. Au lieu de classifier des objets vivants, nous traitons des éléments de langage.
+
+La hiérarchie se présente comme suit, des éléments les plus petits au plus grands :  
+
+caractère > lettre > jeton (token) > mot > phrase > texte
+
+### 🔤 Le caractère (character)
+Un caractère est la plus petite unité symbolique d’un texte.
+Il correspond à un code informatique unique dans un système d’encodage comme ASCII ou Unicode.
+Certains caractères ne sont pas visibles, comme les espaces, les retours à la ligne, ou les symboles de contrôle.
+
+### 🅰️ La lettre (letter)
+Une lettre est un caractère alphabétique, c’est-à-dire un symbole utilisé pour représenter un son linguistique.
+Les lettres appartiennent à un alphabet donné (latin, grec, cyrillique, etc.).
+
+### 🧩 Le jeton (token)
+Un jeton
+
+Accents
+
+### Le mot 
+Un mot
+
+### La phrase 
+Une phrase
+
+### Le texte
+Un texte 
 
 ---------
 Prière de dresser un diagramme de classification d'animaux avec trois axes.
