@@ -40,7 +40,7 @@ En ce qui concerne la taille des animaux, le plus long est la baleine bleue qui 
 La classification par taille est plus complexe à présenter dans un diagramme du fait que l'échelle s'étend de 0,1 mm jusqu'à 30 mètres.
 Il faut donc utiliser une échelle logarithmique, car l'échelle linéaire serait illisible.
 
-Comme il y a de nombreux animaux qui ont le même nombre de pieds et les mêmes tailles, la classification est insuffisante pour distinguer toutes les espèces. On va introduire une troisième caractéristique, par exemple la longueur de vie. Elle varie de quelques heures pour certains insectes aquatiques jusqu`à 190 ans pour les tortues géantes. Pour la représentation de la durée de vie il faut donc également utiliser une échelle logarithmique.
+Comme il y a de nombreux animaux qui ont le même nombre de pieds et les mêmes tailles, la classification est insuffisante pour `différencier toutes les espèces. On va introduire une troisième caractéristique, par exemple la longueur de vie. Elle varie de quelques heures pour certains insectes aquatiques jusqu`à 190 ans pour les tortues géantes. Pour la représentation de la durée de vie il faut donc également utiliser une échelle logarithmique.
 
 Comme exemple j'ai dressé le tableau suivant :  
 
@@ -56,6 +56,9 @@ Comme exemple j'ai dressé le tableau suivant :
 J'ai demandé à un générateur d'images de dresser 3 diagrammes 2D et un diagramme 3D avec les trois axes sur une page. Voici le résultat: 
 
 image
+
+
+
 
 ---------
 Prière de dresser un diagramme de classification d'animaux avec trois axes.
