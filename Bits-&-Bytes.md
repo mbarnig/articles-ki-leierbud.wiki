@@ -3,6 +3,7 @@
 * [bits-and-bytes.txt](https://github.com/mbarnig/articles-ki-leierbud/blob/main/documents/bits-and-bytes.txt)
 * [AI-Days-Lothritz](https://github.com/mbarnig/articles-ki-leierbud/blob/main/documents/AI_days_en.pptx)
 --------
+## Approfondissement de la notion du Bit
 Pour approfondir davantage la notion du bit et du byte je retourne à mon jeu de moulin électronique qui est présenté dans la vitrine des projets de l'IA décisionelle. La petite animation suivante montre un humain qui joue avec des pions noirs contre un ordinateur qui utilise des pions rouges. Comme l'ordinateur ne dispose pas de mécanisme pour placer et déplacer ses pions il guide l'humain moyennant des diodes lumineuses (LED) pour le faire à sa place. Comme l'ordinateur ne dispose pas de caméra pour voir les réactions de son interlocuteur il se base sur des phototransistors pour identifier les mouvements des pions noirs et pour vérifier que l'humain a correctement manipulé les pions rouges. Il confirme la conformité des actions par l'allumage permanente des LEDs.
 
 vidéo
@@ -13,14 +14,19 @@ Les huit positions sur un carré du plateau de jeu forment un byte (octet). Les 
 
 Il importe de retenir que non seulement les deux états d'un bit jouent un rôle dans un processus informatique, mais également le temps. Dans le présent exemple il s'agit d'un protocole de communication lent avec des vitesses de 1 bit par plusieurs secondes. Évidemment le calcul de la réaction de l'ordinateur est plus rapide, ce qui est visible dans la vidéo d'animation.
 
-Dans les protocoles de communication entre hommes et machines d'une application IA contemporaine on utilise aoujourd'hui des vitesses de plusieurs milliards de bits par seconde.
+Dans les protocoles de communication entre hommes et machines d'une application IA contemporaine on utilise aujourd'hui des vitesses de plusieurs milliards de bits par seconde.
 
-Maintenant que les bits reposent sur des fondations solides dans les cerveaux des lecteurs, il convient d'expliquer comment ils sont utilisés pour représenter des objets du monde réel dans les cerveaux de l'IA. Nous allons prendre comme exemple des animaux. Nous allons les classer d'abord suivant deux caractéristiques : 
+## Représentation d'objets dans le cerveau de l'IA
+
+Maintenant que les bits reposent sur des fondations solides dans les cerveaux des lecteurs, il convient d'expliquer comment ils sont utilisés pour représenter des objets du monde réel dans les cerveaux de l'IA. Pour ce faire, je me base sur un exposé de Cédric Lothritz qui est présenté dans l'article "Est-ce que l'IA atteint le niveau C2 du test de langue luxembourgeoise?"
+
+Nous allons prendre comme exemple des animaux. Nous allons les classer d'abord suivant deux caractéristiques : 
 * le nombre de membres (pieds ou bras), exprimé en unités
-* la taille (longueur), exprimée en mètres
-Comme nous avons appris comment les nombres décimaux peuvent être représentés par des bits, je vais retourner au système décimal pour simplifier la représentation de la classification dans le diagramme qui suit.
+* la taille (longueur), exprimée en millimètres
 
-La majorité des animaux a 4 pieds. Certains animaux comme les serpents n'ont pas de membres. Dans le cas des oiseaux et des poissons c'est ambiguë. Est-ce que les ailes et les nageoires sont des membres? À vous de décider. J'ai classé les oiseaux commes animaux avec 2 pieds et les poissons commes animaux sans pieds. Et les escargots et verres de terre. Je considère que leur corps entier constitue un pied unique. Pour les insectes il faut bien savoir compter. Il y en a beaucoup qui ont six pieds. Bien que le mille-pattes n'a pas mille pieds, je risque de dépasser l'échelle du diagramme si je mets le nombre exact. Je souhaite donc introduire un seuil. Comme les poulpes ont huit bras et les calamars même dix, le seuil doit ête supérieur pour pouvoir différencier les nautiles et les insectes. J'ai fixé le seuil à 14. Je ne connais pas d'animaux qui ont trois membres, mais chez les invertébrés, comme les étoiles de mer, le nombre de tentacules peut être impair. Je suis en outre d'avis que le trompe d'un éléphant est un membre et je lui accorde donc cinq points.
+Comme nous avons appris comment les nombres décimaux peuvent être représentés par des bits, je vais retourner au système décimal pour simplifier la description de la classification.
+
+La majorité des animaux a 4 pieds. Certains animaux comme les serpents n'ont pas de pieds. Dans le cas des oiseaux et des poissons c'est ambiguë. Est-ce que les ailes et les nageoires sont des membres? À vous de décider. J'ai classé les oiseaux comme animaux avec 2 pieds et les poissons comme animaux sans pieds. Et les escargots et verres de terre. Je considère que leur corps entier constitue un pied unique. Pour les insectes il faut bien savoir compter. Il y en a beaucoup qui ont six pieds. Bien que le mille-pattes n'a pas mille pieds, je risque de dépasser l'échelle du diagramme si je mets le nombre exact. Je souhaite donc introduire un seuil. Comme les poulpes ont huit bras et les calamars même dix, le seuil doit être supérieur pour pouvoir différencier les nautiles et les insectes. J'ai fixé le seuil à 14. Je ne connais pas d'animaux qui ont trois membres, mais chez les invertébrés, comme les étoiles de mer, le nombre de tentacules peut être impair. Je suis en outre d'avis que le trompe d'un éléphant est un membre et je lui accorde donc cinq points.
 
 En ce qui concerne la taille des animaux, le plus long est la baleine bleue qui peut dépasser 30 mètres. Les animaux les plus petits sont relevés dans la liste qui suit :  
 
@@ -34,7 +40,18 @@ En ce qui concerne la taille des animaux, le plus long est la baleine bleue qui 
 La classification par taille est plus complexe à présenter dans un diagramme du fait que l'échelle s'étend de 0,1 mm jusqu'à 30 mètres.
 Il faut donc utiliser une échelle logarithmique, car l'échelle linéaire serait illisible.
 
-Comme il y a de nombreux animaux qui ont le même nombre de membres et les mêmes tailles, la classification est insuffisante pour distinguer toutes les espèces. On va introduire une troisième caractéristique, par exemple la longueur de vie. Elle varie de quelques heures pour certains insectes aquatiques jusqu`à 190 ans pour les tortues géantes. Pour la représentation il faut donc également une échelle logarithmique.
+Comme il y a de nombreux animaux qui ont le même nombre de pieds et les mêmes tailles, la classification est insuffisante pour distinguer toutes les espèces. On va introduire une troisième caractéristique, par exemple la longueur de vie. Elle varie de quelques heures pour certains insectes aquatiques jusqu`à 190 ans pour les tortues géantes. Pour la représentation de la durée de vie il faut donc également utiliser une échelle logarithmique.
+
+Comme exemple j'ai dressé le tableau suivant :  
+
+| animal | x: membres (n) | y : longueur (mm) | z: durée de vie (heures) |
+| -------
+| éléphant      | 5       | 6000              | 50 * (24 *351)           |
+| chien         | 4       | 500               |z=12
+| perroquet     | 2       | 200               | z=60
+| serpent       | 0       | 1| baleine bleue | 0       | y=30 z=90000              | z=15
+| baleine bleue | 0       | y=30 z=90
+| caméléon nain | 4       | 15 z=3
 
 J'ai demandé au générateur d'images de dresser un diagramme avec ces trois axes 
 
