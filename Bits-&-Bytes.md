@@ -45,7 +45,7 @@ Comme il y a de nombreux animaux qui ont le même nombre de pieds et les mêmes 
 Comme exemple j'ai dressé le tableau suivant :  
 
 | animal | x: membres (n) | y : longueur (mm) | z: durée de vie (heures) |
-| -------
+| ------------- | ------- | ----------------- | ------------------------ |
 | éléphant      | 5       | 6000              | 50 * (24 *351)           |
 | chien         | 4       | 500               | 12 * (24 *351)           |
 | perroquet     | 2       | 200               | 60 * (24 *351)           |
