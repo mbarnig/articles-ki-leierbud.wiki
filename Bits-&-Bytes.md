@@ -53,7 +53,7 @@ Comme exemple j'ai dressé le tableau suivant :
 | baleine bleue | 0       | 30000             | 90 * (24 *351)           |
 | caméléon nain | 4       | 15                | 3 * (24 *351)            |
 
-J'ai demandé au générateur d'images de dresser un diagramme avec ces trois axes 
+J'ai demandé à un générateur d'images de dresser 3 diagrammes 2D et un diagramme 3D avec les trois axes sur une page. Voici le résultat: 
 
 image
 
@@ -63,9 +63,9 @@ L'axe vertical x est échelonnée linéairement de 0 à 14. Elle indique le nomb
 L'axe horizontal y est échelonnée logarithmiquement de 0,1 millimètres jusquà 30 mètres. Elle indique la taille des animaux.
 L'axe perpendiculaire z est échelonnée logarithmiquement d'une heure jusqu'à 200 ans. Elle indique la durée de vie des animaux.
 Les animaux suivants sont à inclure dans les positions adéquates dans le diagramme.
-Un éléphant aux coordinats x=5 y=6 z=50
-Un chien aux coordinats x=4 y= 0,5 z=12
-Un perroquet aux coordinats x=2 y=0,2 z=60
+Un éléphant aux coordinates x=5 y=6 z=50
+Un chien aux coordinates x=4 y= 0,5 z=12
+Un perroquet aux coordinates x=2 y=0,2 z=60
 Un serpent aux coordinats x=0 y=1 z=15
 
 prière d'ajouter les animaux suivants et de présenter les 3 diagrammes 2D et le diagramme 3D sur une page :
@@ -73,5 +73,5 @@ Une baleine bleue x=0 y=30 z=90
 Un caméléon nain X=4 y=0,015 z=3
 
 
-* exemples de Cedric Lothritz et de ..
+
 
