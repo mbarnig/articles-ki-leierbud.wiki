@@ -47,11 +47,11 @@ Comme exemple j'ai dressé le tableau suivant :
 | animal | x: membres (n) | y : longueur (mm) | z: durée de vie (heures) |
 | -------
 | éléphant      | 5       | 6000              | 50 * (24 *351)           |
-| chien         | 4       | 500               |z=12
-| perroquet     | 2       | 200               | z=60
-| serpent       | 0       | 1| baleine bleue | 0       | y=30 z=90000              | z=15
-| baleine bleue | 0       | y=30 z=90
-| caméléon nain | 4       | 15 z=3
+| chien         | 4       | 500               | 12 * (24 *351)           |
+| perroquet     | 2       | 200               | 60 * (24 *351)           |
+| serpent       | 0       | 1000              | 15 * (24 *351)           |
+| baleine bleue | 0       | 30000             | 90 * (24 *351)           |
+| caméléon nain | 4       | 15                | 3 * (24 *351)            |
 
 J'ai demandé au générateur d'images de dresser un diagramme avec ces trois axes 
 
