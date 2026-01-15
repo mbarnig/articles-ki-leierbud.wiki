@@ -71,7 +71,8 @@ La figure suivante montre un exemple de représentation d'un objet réel dans le
 
 image
 
-### Vecteur
+### Vecteurs
+
 On appelle cette représentation un vecteur avec des nombres fractionnaires, c'est à dire des valeurs réelles comprises dans l'intervalle continue entre 0 et 1. Ces valeurs jouent un rôle fondamentale dans la modélisation, l'apprentissage et la prise de décision automatique.
 
 Dans les réseaux de neurones artificiels, par exemple, les poids synaptiques sont des nombres fractionnaires. Ils représentent l’importance relative des connexions entre neurones et sont ajustés progressivement lors de l’apprentissage. De petites variations fractionnaires de ces poids permettent au modèle d’améliorer sa précision de manière fine et progressive.
@@ -82,7 +83,31 @@ Dans notre cas ce vecteur présente un animal.
 
 image
 
-À vous de deviner s'il s'agit d'un chien, d'un loup ou d'un mille-pattes. Comme je ne suis pas à l'origine de la classification, je ne le sais pas. Mais il convient que je vous explique le lien entre les nombres fractionnaires dans le vecteur et les nombre réels dans notre tableau des animaux. Pour le zéro c'est facile. Zéro pieds s'écrit zéro dans les deux cas. Pour le seuil supérieur, le un, on l'associe à la valeur maximale des paramètres du tableau. Pour les pieds, 1 veut dire supérieur ou égal à 14, le seuil défini pour le mille-pattes. Pour la longueur, 1 signifie supérieur ou égal à 30, la taille de la baleine bleue. Et pour la durée, 1 se réfère aux tortues géantes avec une durée de vie de 190 années, où plus. Et pour les valeurs intermédiaires de tous les animaux il faut calculer 
+À vous de deviner s'il s'agit d'un chien, d'un loup ou d'un mille-pattes. Comme je ne suis pas à l'origine de la classification, je ne le sais pas. Mais il convient que je vous explique le lien entre les nombres fractionnaires dans ce vecteur et les nombre réels dans notre tableau des animaux. Pour le zéro c'est facile. Zéro pieds s'écrit zéro dans les deux cas. Pour le seuil supérieur, le un, on l'associe à la valeur maximale des paramètres du tableau. Pour les pieds, 1 veut dire supérieur ou égal à 14, le seuil défini pour le mille-pattes. Pour la longueur, 1 signifie supérieur ou égal à 30, la taille de la baleine bleue. Et pour la durée, 1 se réfère aux tortues géantes avec une durée de vie de 190 années, où plus. Et pour les valeurs intermédiaires des différents animaux, il faut calculer. Par exemple pour la longueur de l'éléphant, on divise 6 par 30, ce qui fait 0,2. Le recours à des exposants dans les nombres fractionnaires permet de traiter des valeurs très grandes et des valeurs très petites, sans erreurs d'arrondissement.
+
+### Matrices 
+
+Pour pouvoir traiter les trois animaux cités ci-avant par l'IA il faut les présenter sous forme de matrices. Il s'agit d'une table en deux dimensions avec des lignes et des colonnes qui contiennent les trois vecteurs: 
+
+[ vecteur avec les paramètres du chien ],
+[ vecteur avec les paramètres du loup ],
+[ vecteur avec les paramètres du mille-pattes ]
+
+Pour le cas concret de notre tableau initial, la matrice se présente comme suit 👍  
+
+[ 
+[
+[
+
+Si on souhaite ajouter d'autres classes, par exemple les plantes et les lauréats du prix Nobel, on utilise un empilement de matrices. Ce schéma mental s'appelle un tenseur 3D.
+
+[ matrice des animaux ],
+[ matrice des plantes ],
+[ matrice des lauréats du prix Nobel ]
+
+Un tel schéma reste compréhensible pour le commun des humains. Mais si on généralise le tenseur à des dimensions supérieures à trois, avec un mélange de vecteurs et de matrices, la compréhension devient plus difficile et reste souvent réservée à l'IA.
+
+On peut se demander pourquoi faut il étendre les tenseurs à des dimensions multiples. Jusqu'à présent les objets que nous avons classifié appartiennent tous à des organismes vivants. Si on ajoute des objets non-organiques, par exemple des objets matériels comme des bâtiments et des moyens de transport, ainsi que des objets immatériels comme des formules mathématiques, la physique, la chimie et le codage informatique, on arrive rapidement à un nombre élevé de dimensions supplémentaires, car ces objets sont tous caractérisés par d'autres paramètres.
 
 
 ---------
