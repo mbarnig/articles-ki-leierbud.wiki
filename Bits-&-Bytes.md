@@ -40,7 +40,9 @@ En ce qui concerne la taille des animaux, le plus long est la baleine bleue qui 
 La classification par taille est plus complexe à présenter dans un diagramme du fait que l'échelle s'étend de 0,1 mm jusqu'à 30 mètres.
 Il faut donc utiliser une échelle logarithmique, car l'échelle linéaire serait illisible.
 
-Comme il y a de nombreux animaux qui ont le même nombre de pieds et les mêmes tailles, la classification est insuffisante pour `différencier toutes les espèces. On va introduire une troisième caractéristique, par exemple la longueur de vie. Elle varie de quelques heures pour certains insectes aquatiques jusqu`à 190 ans pour les tortues géantes. Pour la représentation de la durée de vie il faut donc également utiliser une échelle logarithmique.
+Comme il y a de nombreux animaux qui ont le même nombre de pieds et les mêmes tailles, la classification est insuffisante pour différencier toutes les espèces. On va introduire une troisième caractéristique, par exemple la longueur de vie. Elle varie de quelques heures pour certains insectes aquatiques jusqu`à 190 ans pour les tortues géantes. Pour la représentation graphique de la durée de vie il faut donc également utiliser une échelle logarithmique.
+
+Avec ces trois catégories on peut maintenant dresser un tableau incluant plusieurs animaux et présenter le positionnement sous forme graphique.
 
 Comme exemple j'ai dressé le tableau suivant :  
 
@@ -53,11 +55,23 @@ Comme exemple j'ai dressé le tableau suivant :
 | baleine bleue | 0       | 30000             | 90 * (24 *351)           |
 | caméléon nain | 4       | 15                | 3 * (24 *351)            |
 
-J'ai demandé à un générateur d'images de dresser 3 diagrammes 2D et un diagramme 3D avec les trois axes sur une page. Voici le résultat: 
+Pour créer le diagramme, j'ai demandé à ChatGPT de générer 3 diagrammes 2D et un diagramme 3D avec les trois axes x, y et z, sur une page. Voici le résultat: 
 
 image
 
+Il est parfaitement possible d'identifier les différents animaux à l'aide de leurs positions dans les diagrammes.
 
+Mais qu'est ce qui se passe si j'ajoute des animaux supplémentaires? Il y en a beaucoup qui ont le même nombre de pieds, la même taille et la même durée de vie. Il suffit de passer au quiz "Jolis oiseaux! Nature ou IA?" pour trouver des exemples concrets. Il faut donc ajouter une catégorie de classification supplémentaire, par exemple la couleur des plumes, de la fourrure ou de la peau. Mais de nouveau ce n'est pas suffisant. Il faut des centaines, des milliers, voire des milliards de paramètres pour spécifier correctement chaque animal.
+
+Sur la prochaine page nous allons voir comment l'IA affronte ce défi.
+
+## La représentation d'objets par des vecteurs
+
+La figure suivante montre un exemple de représentation d'un objet réel dans le réseau neuronal d'une IA.
+
+image
+
+On appelle cette représentation un vecteur avec des nombres fractionnaires, c'est à dire des valeurs réelles comprises dans l'intervalle continue entre 0 et 1. Ces valeurs jouent un rôle fondamentale dans la modélisation, l'apprentissage et la prise de décision automatique.
 
 
 ---------
