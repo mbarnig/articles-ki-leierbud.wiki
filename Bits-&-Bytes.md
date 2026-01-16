@@ -497,11 +497,11 @@ tortue géante | 4 | 1200 | 190 * (24 * 365) |,
 -----------------
 english translation by ChatGPT 5.2
 ---------------
-Please generate a 3D diagram to classify animals based on the criteria x, y, and z.
-The x-axis is linearly scaled from 0 to 14. It represents the number of limbs of the animals.
-The y-axis is logarithmically scaled from 0.1 millimeters to 30 meters. It represents the body length of the animals.
-The z-axis is logarithmically scaled from one hour to 190 years. It represents the lifespan of the animals.
-The animals to be positioned in the diagrams with small pictures (emojis) are listed below:
+Please generate a 3D diagram to classify animals based on the criteria x, y, and z.    
+The x-axis is linearly scaled from 0 to 14. It represents the number of limbs of the animals.    
+The y-axis is logarithmically scaled from 0.1 millimeters to 30 meters. It represents the body length of the animals.   
+The z-axis is logarithmically scaled from one hour to 190 years. It represents the lifespan of the animals.    
+The animals to be positioned in the diagrams with small pictures (emojis) are listed below:   
 
 Animal | x | y | z |,   
 Elephant | 5 | 6000 | 50 × (24 × 365) |,        
