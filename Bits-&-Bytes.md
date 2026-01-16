@@ -101,16 +101,16 @@ Pour le cas concret de notre tableau initial, la matrice se présente comme suit
 
 | animal | x: membres (n) | y : longueur (mm) | z: durée de vie (heures) |
 | ------------- | ------- | ----------------- | ------------------------ |
-| éléphant      | 0,357   | 0,2               | 50 * (24 *365)           |
-| chien         | 0,285   | 0,0166666         | 12 * (24 *365)           |
-| perroquet     | 0,143   | 0,01              | 60 * (24 *365)           |
-| serpent       | 0       | 0,3333333         | 15 * (24 *365)           |
-| baleine bleue | 0       | 1                 | 90 * (24 *365)           |
-| caméléon nain | 0,285   | 0,0005            | 3 * (24 *365)            |
-| moineau       | 0,143   | 0,0053333         | 3 * (24 *365)            |
-| rotifère      | 0,071   | 0,0000033         | 4 * 24                   |
-| mille-pattes  | 1       | 0,0001666         | 7 * (24 *365)            |
-| tortue géante | 0,285   | 0,04              | 190 * (24 *365)          |
+| éléphant      | 0,357   | 0,2               | 0,263                    |
+| chien         | 0,285   | 0,0166666         | 0,0631                   |
+| perroquet     | 0,143   | 0,01              | 0,316                    |
+| serpent       | 0       | 0,3333333         | 0,0789                   |
+| baleine bleue | 0       | 1                 | 0,474                    |
+| caméléon nain | 0,285   | 0,0005            | 0,01579                  |
+| moineau       | 0,143   | 0,0053333         | 0,01579                  |
+| rotifère      | 0,071   | 0,0000033         | 0,0000576                |
+| mille-pattes  | 1       | 0,0001666         | 0,0368                   |
+| tortue géante | 0,285   | 0,04              | 1                        |
 
 ### Tenseurs
 
