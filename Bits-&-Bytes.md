@@ -499,18 +499,19 @@ The horizontal y-axis is logarithmically scaled from 0.1 millimeters to 30 meter
 The perpendicular z-axis is logarithmically scaled from one hour to 190 years. It represents the lifespan of the animals.
 The animals to be positioned in the diagrams are listed below:
 
-Animal | x | y | z
-Elephant | 5 | 6000 | 50 × (24 × 365)
-Dog | 4 | 500 | 12 × (24 × 365)
-Parrot | 2 | 300 | 60 × (24 × 365)
-Snake | 0 | 1000 | 15 × (24 × 365)
-Blue whale | 0 | 30000 | 90 × (24 × 365)
-Dwarf chameleon | 4 | 15 | 3 × (24 × 365)
-Sparrow | 2 | 160 | 3 × (24 × 365)
-Rotifer | 1 | 0.1 | 4 × 24
-Millipede | >14 | 50 | 7 × (24 × 365)
-Giant tortoise | 4 | 1200 | 190 × (24 × 365)
-Mayfly | 6 | 2 | 2
+Animal | x | y | z    
+Elephant | 5 | 6000 | 50 × (24 × 365)    
+Dog | 4 | 500 | 12 × (24 × 365)     
+Parrot | 2 | 300 | 60 × (24 × 365)    
+Snake | 0 | 1000 | 15 × (24 × 365)     
+Blue whale | 0 | 30000 | 90 × (24 × 365)    
+Dwarf chameleon | 4 | 15 | 3 × (24 × 365)    
+Sparrow | 2 | 160 | 3 × (24 × 365)     
+Rotifer | 1 | 0.1 | 4 × 24     
+Millipede | >14 | 50 | 7 × (24 × 365)      
+Giant tortoise | 4 | 1200 | 190 × (24 × 365)    
+Mayfly | 6 | 2 | 2     
+
 
 
 
