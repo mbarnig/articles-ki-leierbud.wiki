@@ -93,7 +93,7 @@ Pour pouvoir traiter les trois animaux cités ci-avant par l'IA il faut les pré
 [ vecteur avec les paramètres du loup ],
 [ vecteur avec les paramètres du mille-pattes ]
 
-Pour le cas concret de notre tableau initial, la matrice se présente comme suit 👍  
+Pour le cas concret de notre tableau initial, la matrice se présente comme suit:  
 
 [ 
 [
@@ -357,6 +357,104 @@ C’est précisément ainsi que fonctionnent les <strong data-start="5384" data-
 <p data-start="5526" data-end="5671">👉 <strong data-start="5529" data-end="5554">Sur la prochaine page</strong>, nous verrons comment l’IA relève ce défi à l’aide de vecteurs de grande dimension et de réseaux neuronaux profonds.</p><!--EndFragment-->
 </body>
 </html>
+
+---------------
+ChatGPT 5.2
+---------------
+🧠 La représentation d’objets par des vecteurs
+
+La figure suivante illustre un exemple de représentation d’un objet réel à l’intérieur du réseau neuronal d’une intelligence artificielle.
+
+image
+
+➡️ Vecteurs : une description numérique des objets
+
+On appelle cette représentation un vecteur, composé de nombres fractionnaires, c’est-à-dire de valeurs réelles comprises dans l’intervalle continu [0, 1]. Ces valeurs jouent un rôle fondamental dans la modélisation, l’apprentissage et la prise de décision automatique en intelligence artificielle.
+
+Dans les réseaux de neurones artificiels, par exemple, les poids synaptiques sont des nombres fractionnaires. Ils représentent l’importance relative des connexions entre neurones et sont ajustés progressivement lors de l’apprentissage. De très petites variations fractionnaires de ces poids permettent au modèle d’améliorer sa précision de manière fine et progressive.
+
+💻 Représentation informatique des nombres fractionnaires
+
+Dans la pratique informatique, ces nombres fractionnaires sont représentés :
+
+soit en virgule flottante,
+
+soit, dans certains cas, en virgule fixe, selon les contraintes matérielles.
+
+Les formats à précision réduite (comme float16 ou des représentations sur 8 bits) sont de plus en plus utilisés en IA afin de :
+
+réduire la consommation de mémoire,
+
+diminuer la consommation énergétique,
+
+tout en conservant des performances jugées acceptables.
+
+Cette approche est particulièrement importante pour le déploiement de l’IA sur des systèmes embarqués ou mobiles.
+
+🐾 Un vecteur pour représenter un animal
+
+Dans notre cas, le vecteur présenté correspond à la représentation numérique d’un animal.
+
+image
+
+À vous de deviner :
+👉 s’agit-il d’un chien, d’un loup ou d’un mille-pattes ?
+
+Comme je ne suis pas à l’origine de la classification utilisée, je ne peux pas répondre avec certitude. En revanche, il est important d’expliquer le lien entre les nombres fractionnaires du vecteur et les valeurs réelles du tableau des animaux introduit précédemment.
+
+🔢 Normalisation des paramètres (de la réalité au vecteur)
+
+Le principe est le suivant :
+
+0 correspond à la valeur minimale du paramètre
+👉 par exemple, 0 pied est représenté par 0 dans les deux cas.
+
+1 correspond à la valeur maximale définie pour le paramètre :
+
+🦵 pour le nombre de membres :
+1 signifie “supérieur ou égal à 14”, le seuil fixé pour le mille-pattes ;
+
+📏 pour la longueur :
+1 signifie “supérieur ou égal à 30 m”, la taille maximale de la baleine bleue ;
+
+⏳ pour la durée de vie :
+1 correspond aux tortues géantes, avec une longévité de 190 ans ou plus.
+
+Pour les valeurs intermédiaires, il faut effectuer un calcul de normalisation.
+
+🔍 Exemple :
+La longueur de l’éléphant est d’environ 6 mètres.
+Rapportée à la longueur maximale de 30 mètres, on obtient :
+
+6÷30=0,2
+6÷30=0,2
+
+La valeur 0,2 est alors utilisée dans le vecteur.
+
+Le recours à des exposants dans les nombres fractionnaires (via la virgule flottante) permet de représenter à la fois des valeurs très grandes et des valeurs très petites, tout en limitant les erreurs d’arrondi.
+
+🧮 Matrices : traiter plusieurs objets simultanément
+
+Pour que l’IA puisse traiter plusieurs animaux à la fois (par exemple un chien, un loup et un mille-pattes), il est nécessaire de regrouper leurs vecteurs dans une matrice.
+
+Une matrice est une table à deux dimensions, composée de lignes et de colonnes, où chaque ligne correspond à un vecteur :
+
+[ vecteur représentant le chien ]
+[ vecteur représentant le loup ]
+[ vecteur représentant le mille-pattes ]
+
+
+👉 Cette structure permet à l’IA de :
+
+comparer plusieurs objets,
+
+effectuer des calculs en parallèle,
+
+apprendre des régularités statistiques à grande échelle.
+
+🎯 Conclusion
+
+Les vecteurs permettent de transformer des objets complexes du monde réel en représentations numériques continues, tandis que les matrices permettent de manipuler efficacement des ensembles d’objets. Ces deux notions constituent un pilier fondamental du fonctionnement des systèmes d’intelligence artificielle modernes.
 
 
 ---------
