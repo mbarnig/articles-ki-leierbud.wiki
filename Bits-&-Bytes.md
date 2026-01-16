@@ -46,18 +46,19 @@ Avec ces trois catégories on peut maintenant dresser un tableau incluant plusie
 
 Comme exemple j'ai dressé le tableau suivant :  
 
-| animal | x: membres (n) | y : longueur (mm) | z: durée de vie (heures) |
-| ------------- | ------- | ----------------- | ------------------------ |
-| éléphant      | 5       | 6000              | 50 * (24 * 365)          |
-| chien         | 4       | 500               | 12 * (24 * 365)          |
-| perroquet     | 2       | 300               | 60 * (24 * 365)          |
-| serpent       | 0       | 1000              | 15 * (24 * 365)          |
-| baleine bleue | 0       | 30000             | 90 * (24 * 365           |
-| caméléon nain | 4       | 15                | 3 * (24 * 365)           |
-| moineau       | 2       | 160               | 3 * (24 * 365)           |
-| rotifère      | 1       | 0,1               | 4 * 24                   |
-| mille-pattes  | >14     | 50                | 7 * (24 * 365)           |
-| tortue géante | 4       | 1200              | 190 * (24 * 365)         |
+| animal            | x: membres (n) | y : longueur (mm) | z: durée de vie (heures) |
+| ----------------- | -------------- | ----------------- | ------------------------ |
+| éléphant          | 5              | 6000              | 50 * (24 * 365)          |
+| chien             | 4              | 500               | 12 * (24 * 365)          |
+| perroquet         | 2              | 300               | 60 * (24 * 365)          |
+| serpent           | 0              | 1000              | 15 * (24 * 365)          |
+| baleine bleue     | 0              | 30000             | 90 * (24 * 365           |
+| caméléon nain     | 4              | 15                | 3 * (24 * 365)           |
+| moineau           | 2              | 160               | 3 * (24 * 365)           |
+| rotifère          | 1              | 0,1               | 4 * 24                   |
+| mille-pattes      | >14            | 50                | 7 * (24 * 365)           |
+| tortue géante     | 4              | 1200              | 190 * (24 * 365)         |
+| éphémère          | 6              | 2                 | 2                        |
 
 Pour créer le diagramme, j'ai demandé à ChatGPT de générer 3 diagrammes 2D et un diagramme 3D avec les trois axes x, y et z, sur une page. Voici le résultat: 
 
@@ -73,7 +74,7 @@ Sur la prochaine page nous allons voir comment l'IA affronte ce défi.
 
 La figure suivante montre un exemple de représentation d'un objet réel dans le réseau neuronal d'une IA.
 
-image
+<img width="1340" alt="vecteur" src="https://github.com/user-attachments/assets/6909462c-1507-459d-b5a3-2247e50896e1" />
 
 ### Vecteurs
 
@@ -85,7 +86,7 @@ Dans la pratique informatique, ces nombres fractionnaires sont représentés en 
 
 Dans notre cas ce vecteur présente un animal. 
 
-image
+<img width="1088" alt="3-animals" src="https://github.com/user-attachments/assets/3d270d28-a263-4b79-9984-3de50f7173b2" />
 
 À vous de deviner s'il s'agit d'un chien, d'un loup ou d'un mille-pattes. Comme je ne suis pas à l'origine de la classification, je ne le sais pas. Mais il convient que je vous explique le lien entre les nombres fractionnaires dans ce vecteur et les nombre réels dans notre tableau des animaux. Pour le zéro c'est facile. Zéro pieds s'écrit zéro dans les deux cas. Pour le seuil supérieur, le un, on l'associe à la valeur maximale des paramètres du tableau. Pour les pieds, 1 veut dire supérieur ou égal à 14, le seuil défini pour le mille-pattes. Pour la longueur, 1 signifie supérieur ou égal à 30, la taille de la baleine bleue. Et pour la durée, 1 se réfère aux tortues géantes avec une durée de vie de 190 années, où plus. Et pour les valeurs intermédiaires des différents animaux, il faut calculer. Par exemple pour la longueur de l'éléphant, on divise 6 par 30, ce qui fait 0,2. Le recours à des exposants dans les nombres fractionnaires permet de traiter des valeurs très grandes et des valeurs très petites, sans erreurs d'arrondissement.
 
@@ -93,9 +94,9 @@ image
 
 Pour pouvoir traiter les trois animaux cités ci-avant par l'IA il faut les présenter sous forme de matrices. Il s'agit d'une table en deux dimensions avec des lignes et des colonnes qui contiennent les trois vecteurs: 
 
-[ vecteur avec les paramètres du chien ],
-[ vecteur avec les paramètres du loup ],
-[ vecteur avec les paramètres du mille-pattes ]
+[ vecteur avec les paramètres du chien ],   
+[ vecteur avec les paramètres du loup ],   
+[ vecteur avec les paramètres du mille-pattes ]   
 
 Pour le cas concret de notre tableau initial, la matrice se présente comme suit:  
 
@@ -471,7 +472,14 @@ Les vecteurs permettent de transformer des objets complexes du monde réel en re
 
 
 ---------
-Prière de dresser un diagramme de classification d'animaux avec trois axes.
+Prière de générer 3 diagrammes 2D et un diagramme 3D sur la même page pour classer des animaux  sur base des critéres x, y et z. 
+L'axe vertical x est échelonnée linéairement de 0 à 14. Elle indique le nombre de membres des animaux.
+L'axe horizontal y est échelonnée logarithmiquement de 0,1 millimètres jusquà 30 mètres. Elle indique la taille des animaux.
+L'axe perpendiculaire z est échelonnée logarithmiquement d'une heure jusqu'à 190 ans. Elle indique la durée de vie des animaux.
+Les animaux à positionner dans les diagrammes sont relevés ci-après: 
+
+
+avec trois axes.
 L'axe vertical x est échelonnée linéairement de 0 à 14. Elle indique le nombre de membres des animaux.
 L'axe horizontal y est échelonnée logarithmiquement de 0,1 millimètres jusquà 30 mètres. Elle indique la taille des animaux.
 L'axe perpendiculaire z est échelonnée logarithmiquement d'une heure jusqu'à 200 ans. Elle indique la durée de vie des animaux.
@@ -484,6 +492,7 @@ Un serpent aux coordinats x=0 y=1 z=15
 prière d'ajouter les animaux suivants et de présenter les 3 diagrammes 2D et le diagramme 3D sur une page :
 Une baleine bleue x=0 y=30 z=90
 Un caméléon nain X=4 y=0,015 z=3
+relevés dans la liste qui suit
 
 
 
