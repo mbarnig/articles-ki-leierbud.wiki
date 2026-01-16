@@ -48,15 +48,16 @@ Comme exemple j'ai dressé le tableau suivant :
 
 | animal | x: membres (n) | y : longueur (mm) | z: durée de vie (heures) |
 | ------------- | ------- | ----------------- | ------------------------ |
-| éléphant      | 5       | 6000              | 50 * (24 *365)           |
-| chien         | 4       | 500               | 12 * (24 *365)           |
-| perroquet     | 2       | 300               | 60 * (24 *365)           |
-| serpent       | 0       | 1000              | 15 * (24 *365)           |
-| baleine bleue | 0       | 30000             | 90 * (24 *365)           |
-| caméléon nain | 4       | 15                | 3 * (24 *365)            |
-| moineau       | 2       | 160               | 3 * (24 *365)            |
+| éléphant      | 5       | 6000              | 50 * (24 * 365)          |
+| chien         | 4       | 500               | 12 * (24 * 365)          |
+| perroquet     | 2       | 300               | 60 * (24 * 365)          |
+| serpent       | 0       | 1000              | 15 * (24 * 365)          |
+| baleine bleue | 0       | 30000             | 90 * (24 * 365           |
+| caméléon nain | 4       | 15                | 3 * (24 * 365)           |
+| moineau       | 2       | 160               | 3 * (24 * 365)           |
 | rotifère      | 1       | 0,1               | 4 * 24                   |
-| mille-pattes  | >14     | 50                | 7 * (24 *365)            |
+| mille-pattes  | >14     | 50                | 7 * (24 * 365)           |
+| tortue géante | 4       | 1200              | 190 * (24 * 365)         |
 
 Pour créer le diagramme, j'ai demandé à ChatGPT de générer 3 diagrammes 2D et un diagramme 3D avec les trois axes x, y et z, sur une page. Voici le résultat: 
 
@@ -98,9 +99,18 @@ Pour pouvoir traiter les trois animaux cités ci-avant par l'IA il faut les pré
 
 Pour le cas concret de notre tableau initial, la matrice se présente comme suit:  
 
-[ 
-[
-[
+| animal | x: membres (n) | y : longueur (mm) | z: durée de vie (heures) |
+| ------------- | ------- | ----------------- | ------------------------ |
+| éléphant      | 0,357   | 0,2               | 50 * (24 *365)           |
+| chien         | 0,285   | 0,0166666         | 12 * (24 *365)           |
+| perroquet     | 0,143   | 0,01              | 60 * (24 *365)           |
+| serpent       | 0       | 0,3333333         | 15 * (24 *365)           |
+| baleine bleue | 0       | 1                 | 90 * (24 *365)           |
+| caméléon nain | 0,285   | 0,0005            | 3 * (24 *365)            |
+| moineau       | 0,143   | 0,0053333         | 3 * (24 *365)            |
+| rotifère      | 0,071   | 0,0000033         | 4 * 24                   |
+| mille-pattes  | 1       | 0,0001666         | 7 * (24 *365)            |
+| tortue géante | 0,285   | 0,04              | 190 * (24 *365)          |
 
 ### Tenseurs
 
