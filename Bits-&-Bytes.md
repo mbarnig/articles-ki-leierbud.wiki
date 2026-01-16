@@ -48,13 +48,15 @@ Comme exemple j'ai dressé le tableau suivant :
 
 | animal | x: membres (n) | y : longueur (mm) | z: durée de vie (heures) |
 | ------------- | ------- | ----------------- | ------------------------ |
-| éléphant      | 5       | 6000              | 50 * (24 *351)           |
-| chien         | 4       | 500               | 12 * (24 *351)           |
-| perroquet     | 2       | 300               | 60 * (24 *351)           |
-| serpent       | 0       | 1000              | 15 * (24 *351)           |
-| baleine bleue | 0       | 30000             | 90 * (24 *351)           |
-| caméléon nain | 4       | 15                loup ou d’un
-| moineau       | 2       | 160               
+| éléphant      | 5       | 6000              | 50 * (24 *365)           |
+| chien         | 4       | 500               | 12 * (24 *365)           |
+| perroquet     | 2       | 300               | 60 * (24 *365)           |
+| serpent       | 0       | 1000              | 15 * (24 *365)           |
+| baleine bleue | 0       | 30000             | 90 * (24 *365)           |
+| caméléon nain | 4       | 15                | 3 * (24 *365)            |
+| moineau       | 2       | 160               | 3 * (24 *365)            |
+| rotifère      | 1       | 0,1               | 4 * 24                   |
+| mille-pattes  | >14     | 50                | 7 * (24 *365)            |
 
 Pour créer le diagramme, j'ai demandé à ChatGPT de générer 3 diagrammes 2D et un diagramme 3D avec les trois axes x, y et z, sur une page. Voici le résultat: 
 
