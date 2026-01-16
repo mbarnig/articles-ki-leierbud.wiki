@@ -481,22 +481,42 @@ L'axe horizontal y est échelonnée logarithmiquement de 0,1 millimètres jusqu�
 L'axe perpendiculaire z est échelonnée logarithmiquement d'une heure jusqu'à 190 ans. Elle indique la durée de vie des animaux.
 
 Les animaux à positionner dans les diagrammes avec des petites illustrations sont relevés ci-après: 
-animal | x | y | z
-éléphant | 5 | 6000 | 50 * (24 * 365)
-chien | 4 | 500 | 12 * (24 * 365)
-perroquet | 2 | 300 | 60 * (24 * 365)
-serpent | 0 | 1000 | 15 * (24 * 365)
-baleine bleue | 0 | 30000 | 90 * (24 * 365
-caméléon nain | 4 | 15 | 3 * (24 * 365)
-moineau | 2 | 160 | 3 * (24 * 365)
-rotifère | 1 | 0,1 | 4 * 24
-mille-pattes | >14 | 50 | 7 * (24 * 365)
-tortue géante | 4 | 1200 | 190 * (24 * 365)
-éphémère | 6 | 2 | 2
+animal | x | y | z |,    
+éléphant | 5 | 6000 | 50 * (24 * 365) |,    
+chien | 4 | 500 | 12 * (24 * 365) |,   
+perroquet | 2 | 300 | 60 * (24 * 365) |,    
+serpent | 0 | 1000 | 15 * (24 * 365) |,     
+baleine bleue | 0 | 30000 | 90 * (24 * 365) |,   
+caméléon nain | 4 | 15 | 3 * (24 * 365) |,   
+moineau | 2 | 160 | 3 * (24 * 365) |,   
+rotifère | 1 | 0,1 | 4 * 24 |,   
+mille-pattes | >14 | 50 | 7 * (24 * 365) |, 
+tortue géante | 4 | 1200 | 190 * (24 * 365) |,  
+éphémère | 6 | 2 | 2 |
 
 -----------------
 english translation by ChatGPT 5.2
 ---------------
+Please generate a 3D diagram to classify animals based on the criteria x, y, and z.
+The x-axis is linearly scaled from 0 to 14. It represents the number of limbs of the animals.
+The y-axis is logarithmically scaled from 0.1 millimeters to 30 meters. It represents the body length of the animals.
+The z-axis is logarithmically scaled from one hour to 190 years. It represents the lifespan of the animals.
+The animals to be positioned in the diagrams with small pictures (emojis) are listed below:
+
+Animal | x | y | z |,   
+Elephant | 5 | 6000 | 50 × (24 × 365) |,        
+Dog | 4 | 500 | 12 × (24 × 365) |,       
+Parrot | 2 | 300 | 60 × (24 × 365) |,      
+Snake | 0 | 1000 | 15 × (24 × 365) |,      
+Blue whale | 0 | 30000 | 90 × (24 × 365) |,      
+Dwarf chameleon | 4 | 15 | 3 × (24 × 365) |,      
+Sparrow | 2 | 160 | 3 × (24 × 365) |,       
+Rotifer | 1 | 0.1 | 4 × 24 |,       
+Millipede | >14 | 50 | 7 × (24 × 365) |,        
+Giant tortoise | 4 | 1200 | 190 × (24 × 365) |,      
+Mayfly | 6 | 2 | 2 |       
+
+-----------------------
 Please generate three 2D diagrams and one 3D diagram on the same page to classify animals based on the criteria x, y, and z.
 The vertical x-axis is linearly scaled from 0 to 14. It represents the number of limbs of the animals.
 The horizontal y-axis is logarithmically scaled from 0.1 millimeters to 30 meters. It represents the body length of the animals.
