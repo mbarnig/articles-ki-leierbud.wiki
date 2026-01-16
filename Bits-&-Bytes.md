@@ -472,11 +472,15 @@ Les vecteurs permettent de transformer des objets complexes du monde réel en re
 
 
 ---------
-Prière de générer 3 diagrammes 2D et un diagramme 3D sur la même page pour classer des animaux  sur base des critéres x, y et z. 
+Prière de générer un diagramme 3D pour classer des animaux  sur base des critéres x, y et z. 
+
 L'axe vertical x est échelonnée linéairement de 0 à 14. Elle indique le nombre de membres des animaux.
+
 L'axe horizontal y est échelonnée logarithmiquement de 0,1 millimètres jusquà 30 mètres. Elle indique la taille des animaux.
+
 L'axe perpendiculaire z est échelonnée logarithmiquement d'une heure jusqu'à 190 ans. Elle indique la durée de vie des animaux.
-Les animaux à positionner dans les diagrammes sont relevés ci-après: 
+
+Les animaux à positionner dans les diagrammes avec des petites illustrations sont relevés ci-après: 
 animal | x | y | z
 éléphant | 5 | 6000 | 50 * (24 * 365)
 chien | 4 | 500 | 12 * (24 * 365)
