@@ -670,13 +670,71 @@ Ils se retrouvent alors localisés aux mêmes positions dans les diagrammes. Cet
 
 💾🔢 Représentation binaire des nombres fractionnaires
 
-Maintenant que nous compris les fondations des paramètres normalisés et fractionnaires dans le système décimale, nous devons retourner au système binaire, car les ordinateurs ne sont pas capables de gérer des nombres décimaux.
+Maintenant que nous avons compris les fondations des paramètres normalisés et fractionnaires dans le système décimale, nous devons retourner au système binaire, car les ordinateurs ne sont pas capables de gérer des nombres décimaux.
 
 Un nombre comme 3,2567e−2 est une écriture décimale destinée aux humains. Elle est utilisée pour l'affichage, la lecture, l'écriture dans des rapports, les logs et les résultats scientifiques.
 
-Un nombre binaire fractionnaire pour stocker ce nombre en mémoire d'un ordinateur sécrit sous la forme suivante :
+🔢💻 Virgule flottante binaire
+
+Le format pour stocker ce nombre en mémoire d'un ordinateur s'appelle virgule flottante binaire. Il est standardisé par la norme IEEE 754 et s'écrit sous la forme suivante :
 
 <img width="480" alt="virgule-fractionnaire-binaire" src="https://github.com/user-attachments/assets/f396d3ab-26c3-4146-876d-b5e8d702e84c" />
 
-🔢💻 Virgule flottante binaire
+le nombre est converti en binaire,
+
+arrondi à la précision disponible,
+
+stocké sous forme : signe | exposant binaire | mantisse binaire
+
+Standard IEEE 754
+
+Le standard IEEE 754 est une norme internationale qui définit comment les ordinateurs représentent et manipulent les nombres à virgule flottante (les nombres réels approximés) en binaire.
+
+🧾 Définition simple
+
+IEEE 754 est le standard qui dit :
+
+comment stocker un nombre réel en binaire,
+
+comment calculer avec ces nombres,
+
+comment gérer les cas particuliers (±∞, NaN, zéros, arrondis).
+
+Il est utilisé partout : processeurs, GPU, calcul scientifique, IA, finance, jeux vidéo.
+
+🧠 Pourquoi cette norme existe ?
+
+Les ordinateurs ne savent manipuler que des bits (0 et 1).
+Or, beaucoup de nombres décimaux (comme 0,1) ne peuvent pas être représentés exactement en binaire.
+
+👉 IEEE 754 fournit donc :
+
+un compromis précis et standardisé,
+
+un comportement prévisible et reproductible,
+
+les mêmes résultats sur toutes les machines.
+
+5️⃣ Formats IEEE 754 courants
+
+Format | Bits | Précision
+float16 | 16 | faible
+float32 | 32 | standard
+float64 | 64 | élevée
+
+Plus il y a de bits:
+✔ plus la précision est grande,</p>
+❌ plus la mémoire et l’énergie consommées augmentent.
+
+🧱 Structure d’un nombre IEEE 754</h2>
+Exemple : (simple précision)
+Élément | Taille
+-- | --
+Signe | 1 bit
+Exposant | 8 bits
+Mantisse | 23 bits
+Total | 32 bits
+Il existe aussi 
+float16 (16 bits, IA et GPU)
+float64 (64 bits, haute précision)
  
