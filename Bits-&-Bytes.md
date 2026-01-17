@@ -684,11 +684,11 @@ le nombre est converti en binaire,
 
 arrondi à la précision disponible,
 
-stocké sous forme : signe | exposant binaire | mantisse binaire
+et stocké sous forme : signe | exposant binaire | mantisse binaire
 
 Standard IEEE 754
 
-Le standard IEEE 754 est une norme internationale qui définit comment les ordinateurs représentent et manipulent les nombres à virgule flottante (les nombres réels approximés) en binaire.
+Le standard IEEE 754 est une norme internationale qui définit comment les ordinateurs représentent et manipulent les nombres à virgule flottante en binaire.
 
 🧾 Définition simple
 
@@ -707,6 +707,12 @@ Il est utilisé partout : processeurs, GPU, calcul scientifique, IA, finance, je
 Les ordinateurs ne savent manipuler que des bits (0 et 1).
 Or, beaucoup de nombres décimaux (comme 0,1) ne peuvent pas être représentés exactement en binaire.
 
+Exemple fameux : 
+0.1 + 0.2 = 0.30000000000000004
+
+Ce n’est pas un bug ❌
+C’est une conséquence normale d’IEEE 754, car 0,1 et 0,2 sont approximés en binaire.
+
 👉 IEEE 754 fournit donc :
 
 un compromis précis et standardisé,
@@ -717,26 +723,23 @@ les mêmes résultats sur toutes les machines.
 
 5️⃣ Formats IEEE 754 courants
 
-Format | Bits | Précision
-float16 | 16 | faible
-float32 | 32 | standard
-float64 | 64 | élevée
+Format   | Bits | Précision   
+bfloat16 | 16   | très faible     
+float16  | 16   | faible
+float32  | 32   | standard
+float64  | 64   | élevée
 
 Plus il y a de bits:
-✔ plus la précision est grande,</p>
-❌ plus la mémoire et l’énergie consommées augmentent.
+✔ plus la précision est grande
+❌ plus la mémoire et l’énergie consommées augmentent
 
-🧱 Structure d’un nombre IEEE 754</h2>
-Exemple : (simple précision)
+🧱 Structure du nombre float32 (simple précision)
 Élément | Taille
 -- | --
 Signe | 1 bit
 Exposant | 8 bits
 Mantisse | 23 bits
 Total | 32 bits
-Il existe aussi 
-float16 (16 bits, IA et GPU)
-float64 (64 bits, haute précision)
  
 ⚠️ Valeurs spéciales gérées par IEEE 754
 
@@ -752,10 +755,6 @@ les règles d’arrondi.
 
 👉 Sans cette norme, chaque machine ferait différemment.
 
-0.1 + 0.2 = 0.30000000000000004
-
-Ce n’est pas un bug ❌
-C’est une conséquence normale d’IEEE 754, car 0,1 et 0,2 sont approximés en binaire.
 
 🔢 Qu’est-ce que float16 et bfloat16 ?
 
