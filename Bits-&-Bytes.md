@@ -672,7 +672,11 @@ Ils se retrouvent alors localisés aux mêmes positions dans les diagrammes. Cet
 
 Maintenant que nous compris les fondations des paramètres normalisés et fractionnaires dans le système décimale, nous devons retourner au système binaire, car les ordinateurs ne sont pas capables de gérer des nombres décimaux.
 
-Un nombre binaire fractionnaire sécrit sous la forme suivante :  
+Un nombre comme 3,2567e−2 est une écriture décimale destinée aux humains. Elle est utilisée pour l'affichage, la lecture, l'écriture dans des rapports, les logs et les résultats scientifiques.
+
+Un nombre binaire fractionnaire pour stocker ce nombre en mémoire d'un ordinateur sécrit sous la forme suivante :
+
+<img width="480" alt="nombre-fractionnaire-binaire" src="https://github.com/user-attachments/assets/f9a8e86f-bc1a-46ab-a0e0-919e9f909314" />
 
 image
 
