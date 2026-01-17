@@ -416,7 +416,7 @@ image
 
 Comme je ne suis pas à l’origine de la classification utilisée, je ne peux pas répondre avec certitude. En revanche, il est important d’expliquer le lien entre les nombres fractionnaires du vecteur et les valeurs réelles du tableau des animaux introduit précédemment.
 
-🔢 Normalisation des paramètres (de la réalité au vecteur)
+🔢 Normalisation des paramètres
 
 Le principe est le suivant :
 
@@ -447,6 +447,40 @@ La valeur 0,2 est alors utilisée dans le vecteur.
 
 Le recours à des exposants dans les nombres fractionnaires (via la virgule flottante) permet de représenter à la fois des valeurs très grandes et des valeurs très petites, tout en limitant les erreurs d’arrondi.
 
+Généralisation des paramètres normalisés
+
+L’intelligence artificielle repose sur la manipulation de données numériques représentant des phénomènes réels souvent continus. Dans ce cadre, les nombres normalisés et fractionnaires jouent un rôle central, car ils permettent de modéliser la nuance, l’incertitude et la progression graduelle, éléments essentiels aux systèmes intelligents.
+
+🧠⚙️ Réseaux de neurones et apprentissage automatique
+
+Dans les réseaux de neurones artificiels, chaque connexion entre neurones est associée à un poids fractionnaire. Par exemple, un poids de 0,003 ou −0,75 indique l’influence relative d’une entrée sur la sortie du réseau. Lors de l’apprentissage, ces poids sont ajustés par de très petites variations fractionnaires à l’aide d’algorithmes d’optimisation comme la descente de gradient. Cette finesse permet au modèle d’apprendre progressivement des relations complexes dans les données.
+
+🎯📈 Probabilités et prise de décision
+
+Les systèmes d’IA produisent souvent des scores de probabilité compris entre 0 et 1. En reconnaissance d’images, un modèle peut estimer qu’une photo contient:
+un chat avec une probabilité de 0,92,
+un chien avec une probabilité de 0,07,
+un autre objet avec une probabilité de 0,01.
+Ces valeurs fractionnaires permettent au système de prendre des décisions pondérées et d’exprimer son degré de confiance.
+
+🗣️📚 Traitement du langage naturel (NLP)
+
+Dans le traitement automatique du langage, les mots sont représentés par des vecteurs de nombres fractionnaires (embeddings). La similarité entre deux mots est souvent exprimée par une valeur fractionnaire :
+similarité (roi, reine) ≈ 0,9
+similarité (roi, voiture) ≈ 0,1
+Ces valeurs permettent aux systèmes de traduction automatique, de recherche sémantique ou de résumé de comprendre le sens des textes.
+
+👁️🖼️ Vision par ordinateur
+
+En vision artificielle, les pixels sont souvent normalisés entre 0 et 1. De plus, les coordonnées des objets détectés sont exprimées par des valeurs fractionnaires, par exemple :
+x = 0,35, y = 0,18
+largeur = 0,42, hauteur = 0,60
+Cela permet aux modèles de fonctionner indépendamment de la résolution de l’image.
+
+📉🔧 Optimisation et fonctions de coût
+
+Les algorithmes d’IA évaluent leurs performances à l’aide de fonctions de coût fractionnaires. Une erreur de 0,02 indique un modèle plus performant qu’une erreur de 0,15. Ces valeurs guident l’amélioration progressive des modèles lors de l’entraînement.
+
 🧮 Matrices : traiter plusieurs objets simultanément
 
 Pour que l’IA puisse traiter plusieurs animaux à la fois (par exemple un chien, un loup et un mille-pattes), il est nécessaire de regrouper leurs vecteurs dans une matrice.
@@ -465,6 +499,8 @@ comparer plusieurs objets,
 effectuer des calculs en parallèle,
 
 apprendre des régularités statistiques à grande échelle.
+
+
 
 🎯 Conclusion
 
@@ -567,7 +603,8 @@ et seront alors localisés dans les mêmes positions.
 -------
 ChatGPT
 --------
-Représentation des valeurs et limites de la virgule fixe
+Représentation des valeurs et limites de la virgule fixe   
+
 La représentation des valeurs au moyen de nombres à virgule fixe ne permet pas toujours d’effectuer des calculs avec la précision requise, en particulier lorsque l’on manipule des valeurs très petites, qui sont alors arrondies.
 En revanche, l’utilisation de la notation scientifique, également appelée notation exponentielle, permet de conserver une bien meilleure précision. Par exemple, la durée de vie de l’éphémère peut être exprimée de manière plus fidèle sous la forme :
 2,283105
@@ -580,8 +617,9 @@ En revanche, l’utilisation de la notation scientifique, également appelée no
  
 au lieu de la valeur arrondie :
 0,00023
-0,00023
+
 Il est vrai que, dans le cas de la durée de vie d’un animal — qui peut varier sensiblement d’un individu à l’autre — une telle précision n’est pas indispensable. En revanche, pour d’autres caractéristiques, cette précision peut s’avérer essentielle.
+
 Notation scientifique et calculs en intelligence artificielle
 Pour cette raison, la notation scientifique est largement utilisée dans les calculs réalisés par les systèmes d’intelligence artificielle. Elle s’écrit sous la forme générale :
 a
