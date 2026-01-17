@@ -762,23 +762,19 @@ Ce sont deux formats de nombres à virgule flottante sur 16 bits, utilisés pour
 
 Ils suivent l’esprit de IEEE 754, mais avec des compromis différents.
 
-🧠 Comparaison synthétique</h2>
-Critère | float16 | bfloat16
--- | -- | --
-Bits | 16 | 16
-Exposant | 5 | 8
-Mantisse | 10 | 7
-Précision | ⭐⭐⭐ | ⭐⭐
-Plage de valeurs | ⭐⭐ | ⭐⭐⭐⭐
-Inférence | ✅ | ✅
-Entraînement | ⚠️ | ✅
-Robustesse | moyenne | élevée
+🧠 Comparaison synthétique
+Critère  | float16 | bfloat16 |
+-------- | ------- | -------- |
+Signe    |   1     |    1     |
+Bits     |   16    |    16    |
+Exposant |   5     |    8     |
+Mantisse |   10    |    7     |
 
 👉 Différence clé :
 
-float16 privilégie la précision (mantisse plus longue)
+float16 privilégie la précision (mantisse plus longue : 10 bits)
 
-bfloat16 privilégie la plage de valeurs (exposant plus large)
+bfloat16 privilégie la plage de valeurs (exposant plus large : 8 bits)
 
 📐 Conséquences pratiques
 🎯 Précision
