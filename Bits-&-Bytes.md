@@ -738,3 +738,75 @@ Il existe aussi
 float16 (16 bits, IA et GPU)
 float64 (64 bits, haute précision)
  
+⚠️ Valeurs spéciales gérées par IEEE 754
+
+La norme définit explicitement :
+
++∞ / −∞ (dépassement de capacité),
+
+NaN (Not a Number, ex. 0/0),
+
++0 et −0,
+
+les règles d’arrondi.
+
+👉 Sans cette norme, chaque machine ferait différemment.
+
+0.1 + 0.2 = 0.30000000000000004
+
+Ce n’est pas un bug ❌
+C’est une conséquence normale d’IEEE 754, car 0,1 et 0,2 sont approximés en binaire.
+
+🔢 Qu’est-ce que float16 et bfloat16 ?
+
+Ce sont deux formats de nombres à virgule flottante sur 16 bits, utilisés pour accélérer les calculs et réduire la mémoire, surtout sur GPU/TPU.
+
+Ils suivent l’esprit de IEEE 754, mais avec des compromis différents.
+
+🧠 Comparaison synthétique</h2>
+Critère | float16 | bfloat16
+-- | -- | --
+Bits | 16 | 16
+Exposant | 5 | 8
+Mantisse | 10 | 7
+Précision | ⭐⭐⭐ | ⭐⭐
+Plage de valeurs | ⭐⭐ | ⭐⭐⭐⭐
+Inférence | ✅ | ✅
+Entraînement | ⚠️ | ✅
+Robustesse | moyenne | élevée
+
+👉 Différence clé :
+
+float16 privilégie la précision (mantisse plus longue)
+
+bfloat16 privilégie la plage de valeurs (exposant plus large)
+
+📐 Conséquences pratiques
+🎯 Précision
+
+float16 : meilleure précision locale (≈ 3 décimales)
+
+bfloat16 : précision plus faible (≈ 2 décimales)
+
+🌍 Plage de valeurs (dynamique)
+
+float16 : plage limitée → risque d’overflow/underflow
+
+bfloat16 : même plage que float32 → beaucoup plus robuste
+
+🤖 Usage en intelligence artificielle
+🔹 float16
+
+Très utilisé pour l’inférence
+
+Performant sur GPU modernes
+
+Peut nécessiter des techniques de stabilisation (loss scaling)
+
+🔹 bfloat16
+
+Très utilisé pour l’entraînement
+
+Plus stable numériquement
+
+Préféré sur TPU et de plus en plus sur GPU
