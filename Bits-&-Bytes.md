@@ -665,3 +665,16 @@ le même nombre de membres,
 une taille comparable,
 une durée de vie similaire.
 Ils se retrouvent alors localisés aux mêmes positions dans les diagrammes. Cette observation met en évidence les limites d’une classification fondée sur un petit nombre de paramètres et prépare naturellement l’introduction de représentations vectorielles de très grande dimension, telles qu’elles sont utilisées dans les modèles modernes d’intelligence artificielle.
+
+--------
+
+💾🔢 Représentation binaire des nombres fractionnaires
+
+Maintenant que nous compris les fondations des paramètres normalisés et fractionnaires dans le système décimale, nous devons retourner au système binaire, car les ordinateurs ne sont pas capables de gérer des nombres décimaux.
+
+Un nombre binaire fractionnaire sécrit sous la forme suivante :  
+
+image
+
+🔢💻 Virgule flottante binaire
+ 
