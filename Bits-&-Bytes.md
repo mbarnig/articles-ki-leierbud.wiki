@@ -676,8 +676,7 @@ Un nombre comme 3,2567e−2 est une écriture décimale destinée aux humains. E
 
 Un nombre binaire fractionnaire pour stocker ce nombre en mémoire d'un ordinateur sécrit sous la forme suivante :
 
-
-
+<img width="480" alt="virgule-fractionnaire-binaire" src="https://github.com/user-attachments/assets/2ed54d3b-1dff-47d9-bee4-aba32c60e1e1" />
 
 
 🔢💻 Virgule flottante binaire
