@@ -537,6 +537,28 @@ Giant tortoise | 4 | 1200 | 190 × (24 × 365)
 Mayfly | 6 | 2 | 2     
 
 ------------------
+La représentation des valeurs par des nombres avec virgule fixe ne permet pas de calculer avec la précision requise du fait de l'arrondissement des valeurs très petites. Si on utilise la notation scientifique, aussi appelée notation exponentielle, on peut écrire la durée de vie de l'éphèmère comme valeur précise
+2,283105e-4 au lieu de la valeur arrondie 0,00023
+Il est vrai que pour la durée de vie, qui peut varier sensiblement d'un individu à l'autre, cette précision n'est pas nécessaire, mais pour d'autres caractéristiques cela peut être important.
+Pour cette raison la notation scientifique est utilisée dans les calculs des IAs avec la forme générale a*e-n où
+a -> mantisse ou significande
+e-n -> exposant décimal (négatif ou positif)
+Une question se pose. Est-ce qu'une mantisse peut être négative ? En général, oui. Il suffit de penser aux températures, aux étages dans un parking ou à un compte bancaire découvert commes paramètres. Dans notre exemple, non. Seuls les exposants sont négatifs ou positifs pour les trois caractéritiques des animaux.
+Tableau des animaux représenté en notation scientifique décimale
 
+Si on écrit les paramètres des animaux dans notre exemple en notation scientifique décimale, on obtient le tableau suivant:
 
+À partir des données du tableau, il est possible de générer trois diagrammes 2D et un diagramme 3D, avec les axes x, y et z, afin de visualiser la position relative de chaque animal. J'ai demandé à des générateurs d'images par IA de créer ces diagrammes. Les seuls qui ont réussi à produire des résultats satisfaisants sont le générateur «GPT Image-1.5» intégré dans ChatGPT-5.2 et le générateur «Nano Banana Pro» de Google. 
 
+Les illustrations générées sont affichées ci-après:
+
+À noter que les deux générateurs d'images IA n'ont pas réussi à positionner correctement les animaux dans les diagrammes 3D. Ce n'est pas gênant pour notre exemple, car je souhaite seulement montrer le principe et poser la question ce qui se passe lorsqu'on ajoute davantage d’animaux.
+
+🧩 Limites de la classification simple
+
+Beaucoup d'animaux partagent :
+le même nombre de pieds,
+une taille comparable,
+une durée de vie similaire,
+
+et seront alors localisés dans les mêmes positions.
