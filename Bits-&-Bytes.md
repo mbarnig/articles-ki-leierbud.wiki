@@ -562,3 +562,68 @@ une taille comparable,
 une durée de vie similaire,
 
 et seront alors localisés dans les mêmes positions.
+
+
+-------
+ChatGPT
+--------
+Représentation des valeurs et limites de la virgule fixe
+La représentation des valeurs au moyen de nombres à virgule fixe ne permet pas toujours d’effectuer des calculs avec la précision requise, en particulier lorsque l’on manipule des valeurs très petites, qui sont alors arrondies.
+En revanche, l’utilisation de la notation scientifique, également appelée notation exponentielle, permet de conserver une bien meilleure précision. Par exemple, la durée de vie de l’éphémère peut être exprimée de manière plus fidèle sous la forme :
+2,283105
+×
+10
+−
+4
+2,283105×10 
+−4
+ 
+au lieu de la valeur arrondie :
+0,00023
+0,00023
+Il est vrai que, dans le cas de la durée de vie d’un animal — qui peut varier sensiblement d’un individu à l’autre — une telle précision n’est pas indispensable. En revanche, pour d’autres caractéristiques, cette précision peut s’avérer essentielle.
+Notation scientifique et calculs en intelligence artificielle
+Pour cette raison, la notation scientifique est largement utilisée dans les calculs réalisés par les systèmes d’intelligence artificielle. Elle s’écrit sous la forme générale :
+a
+×
+10
+n
+a×10 
+n
+ 
+où :
+a
+a est la mantisse (ou significande),
+n
+n est l’exposant décimal, qui peut être positif ou négatif.
+
+La mantisse peut-elle être négative ?
+Une question naturelle se pose : une mantisse peut-elle être négative ?
+En général, oui. Il suffit de penser à des paramètres comme :
+la température (au-dessous de zéro),
+les niveaux dans un parking souterrain,
+ou un solde bancaire négatif.
+Dans notre exemple, toutefois, ce n’est pas le cas :
+les mantisses sont toujours positives, et seules les valeurs des exposants peuvent être négatives ou positives pour les trois caractéristiques étudiées (nombre de membres, taille, durée de vie).
+
+Tableau des animaux en notation scientifique décimale
+Si l’on exprime les paramètres des animaux de notre exemple en notation scientifique décimale, on obtient un tableau de valeurs homogène, adapté aussi bien à l’analyse numérique qu’à la visualisation graphique.
+À partir des données de ce tableau, il est possible de générer :
+trois diagrammes 2D,
+et un diagramme 3D,
+avec les axes x, y et z, afin de visualiser la position relative de chaque animal dans l’espace des caractéristiques.
+
+Génération des diagrammes par IA
+J’ai demandé à plusieurs générateurs d’images basés sur l’IA de produire ces diagrammes. Les seuls ayant fourni des résultats satisfaisants sont :
+le générateur GPT Image-1.5, intégré dans ChatGPT-5.2,
+et le générateur Nano Banana Pro de Google.
+Les illustrations générées sont présentées ci-après.
+Il convient toutefois de noter que les deux générateurs n’ont pas réussi à positionner parfaitement les animaux dans les diagrammes 3D. Cela n’est pas problématique dans le cadre de cet exemple, car l’objectif est avant tout d’illustrer le principe général et de préparer la question suivante.
+
+🧩 Limites d’une classification simple
+
+Lorsque l’on ajoute un plus grand nombre d’animaux, on constate rapidement que beaucoup d’entre eux partagent :
+le même nombre de membres,
+une taille comparable,
+une durée de vie similaire.
+Ils se retrouvent alors localisés aux mêmes positions dans les diagrammes. Cette observation met en évidence les limites d’une classification fondée sur un petit nombre de paramètres et prépare naturellement l’introduction de représentations vectorielles de très grande dimension, telles qu’elles sont utilisées dans les modèles modernes d’intelligence artificielle.
