@@ -115,6 +115,7 @@ Pour le cas concret de notre tableau initial, la matrice se présente comme suit
 
 ### Tenseurs
 
+Après cette excursion dans le monde des bits qui manipulent des nombres fractionnaires avec virgules flottantes, nous retournons à nos amis les animaux. 
 Si on souhaite ajouter d'autres classes, par exemple les plantes et les lauréats du prix Nobel, on utilise un empilement de matrices. Ce schéma mental s'appelle un tenseur 3D.
 
 [ matrice des animaux ],
@@ -129,7 +130,7 @@ En outre il faut adapter la représentation numérique au type de l'IA. Pour la 
 
 Vouloir décrire en détail tous les cas qui peuvent se présenter dépasserait largement le cadre du portail KI-Léierbud.
 
-Sur la prochaine page je vais donc me limiter à présenter seulement la représentation numérique d'objets dans le cerveau d'une deuxième classe d'applications IA, mais pas la moindre: les modèles IA de langage LLM (Large Language Model).
+Dans les prochains chapitres de cette page je vais donc me limiter à présenter la représentation numérique d'objets dans le cerveau d'une IA uniquement  pour une deuxième classe d'application, mais pas la moindre: les modèles IA de langage LLM (Large Language Model).
 
 ## Présentation des éléments de langage dans les LMMs
 
@@ -723,11 +724,12 @@ les mêmes résultats sur toutes les machines.
 
 5️⃣ Formats IEEE 754 courants
 
-Format   | Bits | Précision   
-bfloat16 | 16   | très faible     
-float16  | 16   | faible
-float32  | 32   | standard
-float64  | 64   | élevée
+Format   | Bits | Précision    |
+---------|------|--------------| 
+bfloat16 | 16   | très faible  |      
+float16  | 16   | faible       |
+float32  | 32   | standard     | 
+float64  | 64   | élevée       |    
 
 Plus il y a de bits:
 ✔ plus la précision est grande
@@ -805,3 +807,149 @@ Très utilisé pour l’entraînement
 Plus stable numériquement
 
 Préféré sur TPU et de plus en plus sur GPU
+
+------------------
+ChatGPT pour Tenseurs
+---------------------------
+🧩 Tenseurs
+
+Après cette excursion dans le monde des bits et des nombres fractionnaires à virgule flottante, revenons à nos amis… les animaux 🐾.
+
+Jusqu’à présent, nous avons représenté nos objets sous forme de vecteurs et de matrices. Si nous souhaitons ajouter d’autres classes d’objets — par exemple les plantes 🌱 ou les lauréats du prix Nobel 🏅 — il devient naturel d’empiler des matrices.
+
+Ce schéma mental correspond à ce que l’on appelle un tenseur à trois dimensions (tenseur 3D) :
+
+```
+[ matrice des animaux ],
+[ matrice des plantes ],
+[ matrice des lauréats du prix Nobel ]
+```
+Un tel empilement reste relativement intuitif et compréhensible pour la plupart des humains.
+📐 Pourquoi des tenseurs de dimension élevée ?
+
+Dès que l’on généralise les tenseurs à des dimensions supérieures à trois, en combinant vecteurs, matrices et empilements multiples, la compréhension devient rapidement plus abstraite et reste souvent réservée aux systèmes d’IA eux-mêmes.
+
+Pourquoi une telle complexité est-elle nécessaire ?
+
+Jusqu’ici, nos exemples concernaient uniquement des organismes vivants. Si l’on ajoute :
+
+des objets non organiques (bâtiments 🏢, moyens de transport 🚗✈️),
+
+des objets immatériels (formules mathématiques ➗, concepts de physique ⚛️, de chimie 🧪, ou encore du code informatique 💻),
+
+on introduit immédiatement de nouveaux paramètres spécifiques à chaque catégorie. Chaque paramètre supplémentaire correspond à une nouvelle dimension dans l’espace de représentation.
+
+On atteint alors très rapidement des espaces à dizaines, centaines, voire milliers de dimensions.
+
+🤖 Des tenseurs adaptés au type d’IA
+
+Il est également essentiel d’adapter la représentation numérique au type d’application IA :
+
+👁️ Vision artificielle et reconnaissance d’images
+
+🗣️ Reconnaissance et synthèse vocale
+
+🌍 Traduction automatique et traitement du langage
+
+Chaque domaine utilise des structures tensorielles différentes, optimisées pour la nature des données traitées.
+
+Décrire de manière exhaustive tous les cas possibles dépasserait largement le cadre du portail KI-Léierbud.
+
+🎯 Focalisation sur une classe majeure : les modèles de langage
+
+Dans les chapitres suivants, nous allons donc nous concentrer sur une deuxième grande classe d’applications, qui n’est certainement pas la moindre :
+👉 les modèles de langage de grande taille, ou LLM (Large Language Models).
+
+🗣️ Représentation des éléments de langage dans les LLM
+
+L’article « Est-ce que l’IA atteint le niveau C2 du test de langue luxembourgeoise ? » introduit les LLM dans le contexte spécifique de la langue luxembourgeoise.
+
+Ici, nous allons analyser plus généralement la chaîne linguistique et la hiérarchie symbolique des langues.
+
+Au lieu de classifier des objets du monde physique, nous traitons désormais des éléments de langage.
+
+La hiérarchie linguistique, du plus petit au plus grand élément, peut être résumée ainsi :
+
+`caractère → lettre → jeton (token) → mot → phrase → texte`   
+
+🔤 Le caractère (character)
+
+Un caractère est la plus petite unité symbolique d’un texte.
+Il correspond à un code numérique unique dans un système d’encodage comme ASCII ou Unicode.
+
+Certains caractères sont :
+
+visibles (lettres, chiffres, ponctuation),
+
+invisibles (espaces, retours à la ligne, tabulations),
+
+ou purement techniques (symboles de contrôle).
+
+🅰️ La lettre (letter)
+
+Une lettre est un caractère alphabétique servant à représenter un son linguistique.
+Les lettres appartiennent à un alphabet donné : latin, grec, cyrillique, etc.
+
+👉 Toutes les lettres sont des caractères, mais tous les caractères ne sont pas des lettres.
+
+🧩 Le jeton (token)
+
+Le jeton est l’unité de base réellement manipulée par les LLM.
+
+Un token peut représenter :
+
+une lettre,
+
+une partie de mot,
+
+un mot entier,
+
+un symbole,
+
+ou même un espace.
+
+Les accents, suffixes, préfixes et variations morphologiques sont souvent intégrés dans les tokens selon les règles du tokeniseur utilisé par le modèle.
+📝 Le mot (word)
+
+Un mot est une unité linguistique dotée d’un sens dans une langue donnée.
+
+Dans un LLM, un mot est généralement représenté par un ou plusieurs tokens.
+
+👉 La notion de mot est intuitive pour l’humain, mais secondaire pour l’IA, qui raisonne principalement en tokens.
+
+📖 La phrase (sentence)
+
+Une phrase est une séquence structurée de mots exprimant une idée complète.
+Pour un LLM, une phrase est une suite ordonnée de tokens, enrichie par :
+
+la syntaxe,
+
+le contexte,
+
+les relations sémantiques internes.
+
+📚 Le texte (text)
+
+Un texte est un ensemble cohérent de phrases.
+Dans un modèle de langage, il est représenté comme un grand tenseur, intégrant :
+
+les tokens,
+
+leur position,
+
+le contexte global,
+
+et les relations à longue portée entre les éléments.
+
+🧠 Conclusion
+
+Les tenseurs constituent le support mathématique fondamental permettant aux IA de représenter :
+
+des objets physiques,
+
+des concepts abstraits,
+
+et désormais, le langage humain.
+
+Ces représentations tensorielles donnent naissance aux notions clés d’embeddings, d’attention et de compréhension contextuelle dans les modèles de langage modernes. Ces thèmes seront développés dans des articles spécifiques, tout comme les codes, les qubits et les formats de données particuliers mentionnés dans l’introduction de la présente contribution.
+
