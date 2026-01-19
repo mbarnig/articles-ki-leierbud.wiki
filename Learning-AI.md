@@ -15,3 +15,8 @@ Programmer des cartes, robots, jeux, etc., la seule limite est l'imagination !
 
 [Teachino](https://www.teachino.io/) begleitet Dich und Deine Schüler:innen durch den gesamten Lernprozess – von der KI-gestützten Materialerstellung bis zur gezielten Lernbegleitung und Reflexion. Gestalte spannende Unterrichtsmaterialien, fördere individuelles und selbstgesteuertes Lernen und behalte Lernfortschritte und Entwicklungspotenziale immer im Blick.
 
+# IFEN
+* [séminaire IA](https://ssl.education.lu/ifen/catalog/search?thematics=19002)
+* [cours Vittascience](https://ssl.education.lu/ifen/catalog/search?thematics=19002&s=vittascience)
+* [cours fobizz](https://ssl.education.lu/ifen/catalog/search?thematics=19002&s=fobizz)
+* [cours Teachino](https://ssl.education.lu/ifen/catalog/search?thematics=19002&s=teachino)
