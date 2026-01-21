@@ -1,3 +1,7 @@
+## Apprentissage de l'IA au Luxembourg
+
+## AI learning in Luxembourg
+
 L'apprentissage de l'IA au Luxembourg est accessible via des initiatives nationales comme KI Léierbud et Elements of AI, offrant des cours gratuits pour tous. L'Université du Luxembourg propose des programmes académiques approfondis en IA, et le Digital Learning Hub centralise des formations pour tous niveaux, du débutant à l'expert, en collaboration avec des acteurs comme l'[AI Factory](https://www.google.com/search?client=safari&rls=en&q=AI+Factory&ie=UTF-8&oe=UTF-8&ved=2ahUKEwi2g6jruJySAxVvh_0HHQfvMWoQgK4QegQIARAC), ciblant aussi bien le grand public que les professionnels. 
 Pour le grand public (débutants)
 [KI Léierbud](https://www.google.com/search?client=safari&rls=en&q=KI+L%C3%A9ierbud&ie=UTF-8&oe=UTF-8&ved=2ahUKEwi2g6jruJySAxVvh_0HHQfvMWoQgK4QegQIAxAB) : Plateforme ludique et inclusive pour découvrir les bases de l'IA, soutenue par le Ministère de la Digitalisation.
