@@ -66,14 +66,14 @@ Afin de pouvoir répondre à toutes ses missions, le SCRIPT est organisé en cin
 Le directeur du Script est Luc Weis.
 Les responsdables des divisions sont : 
 
-Division de l’innovation pédagogique et technologique : Daniela Hau
-Division de la coordination d’initiatives et de programmes pédagogiques : Luc Belling
-Division du développement du curriculum : Halldor Halldorsson
-Division du développement de matériels didactiques : Élaboration de matériel didactique : Da Silva Castanheira
-Division du développement de matériels didactiques : Unité de production et de distribution : Dirk Sumkötter
-Division du traitement de données sur la qualité de l’encadrement et de l’offre scolaire et éducative : Elisa Mazzucato
+* Division de l’innovation pédagogique et technologique : Daniela Hau
+* Division de la coordination d’initiatives et de programmes pédagogiques : Luc Belling
+* Division du développement du curriculum : Halldor Halldorsson
+* Division du développement de matériels didactiques : Élaboration de matériel didactique : Da Silva Castanheira
+* Division du développement de matériels didactiques : Unité de production et de distribution : Dirk Sumkötter
+* Division du traitement de données sur la qualité de l’encadrement et de l’offre scolaire et éducative : Elisa Mazzucato
 
-Le total du personnel du SCRIPT présenté sur so0n site web s'élève à 152 personnes
+Le total du personnel du SCRIPT présenté sur son site web s'élève à environ 152 personnes.
 
 ### CNPD
 
@@ -115,6 +115,12 @@ En tant que membre de la Fédération des Tiers de Confiance du numérique (FnTC
 
 ### BEE SECURE
 
+### FNR
 
+### Luxembourg Tech School
+ASBL recognized as public interest organisation
+Learn to combine Technology, Creativity and Business to solve problems in a project-based environment and get personalized coaching all along.
+This epic program is for all 12-19 years old students who are passionate about the digital world and eager to learn and apply technology in a real business and creative context.
+We offer a 3 year program. You can start with Level G0, Level One or Level Up, depending on your age. Each level is divided into up to 3 modules, each centered on one specific domain.
 
 
