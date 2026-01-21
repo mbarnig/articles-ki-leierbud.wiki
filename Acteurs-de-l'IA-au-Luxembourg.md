@@ -142,4 +142,6 @@ Learn to combine Technology, Creativity and Business to solve problems in a proj
 This epic program is for all 12-19 years old students who are passionate about the digital world and eager to learn and apply technology in a real business and creative context.
 We offer a 3 year program. You can start with Level G0, Level One or Level Up, depending on your age. Each level is divided into up to 3 modules, each centered on one specific domain.
 
+### EduScript
 
+* [Eduscript](https://eduscript.lu)
