@@ -1,3 +1,18 @@
+L'apprentissage de l'IA au Luxembourg est accessible via des initiatives nationales comme KI Léierbud et Elements of AI, offrant des cours gratuits pour tous. L'Université du Luxembourg propose des programmes académiques approfondis en IA, et le Digital Learning Hub centralise des formations pour tous niveaux, du débutant à l'expert, en collaboration avec des acteurs comme l'[AI Factory](https://www.google.com/search?client=safari&rls=en&q=AI+Factory&ie=UTF-8&oe=UTF-8&ved=2ahUKEwi2g6jruJySAxVvh_0HHQfvMWoQgK4QegQIARAC), ciblant aussi bien le grand public que les professionnels. 
+Pour le grand public (débutants)
+[KI Léierbud](https://www.google.com/search?client=safari&rls=en&q=KI+L%C3%A9ierbud&ie=UTF-8&oe=UTF-8&ved=2ahUKEwi2g6jruJySAxVvh_0HHQfvMWoQgK4QegQIAxAB) : Plateforme ludique et inclusive pour découvrir les bases de l'IA, soutenue par le Ministère de la Digitalisation.
+[Elements of AI](https://www.google.com/search?client=safari&rls=en&q=Elements+of+AI&ie=UTF-8&oe=UTF-8&ved=2ahUKEwi2g6jruJySAxVvh_0HHQfvMWoQgK4QegQIAxAD) Luxembourg : Cours en ligne gratuits, partie de la stratégie nationale, pour comprendre l'IA sans programmation complexe, coordonné par le [Digital Learning Hub](https://www.dlh.lu/eofai).
+[lifelong-learning.lu](https://www.google.com/search?client=safari&rls=en&q=lifelong-learning.lu&ie=UTF-8&oe=UTF-8&ved=2ahUKEwi2g6jruJySAxVvh_0HHQfvMWoQgK4QegQIAxAG) : Propose des ateliers comme "AI for All" pour démystifier l'IA, avec des exemples pratiques. 
+Pour les professionnels et étudiants
+Université du Luxembourg : Offre des cursus Bachelor, Master et Doctorat intégrant l'IA dans diverses disciplines (informatique, droit, sciences sociales) avec une approche interdisciplinaire.
+Digital Learning Hub (DLH) : Centralise l'offre de formation, avec des parcours courts et longs, des cours spécifiques pour les enseignants (via IFEN) et l'école de code 42 Luxembourg.
+[Luxembourg AI Factory](https://www.google.com/search?client=safari&rls=en&q=Luxembourg+AI+Factory&ie=UTF-8&oe=UTF-8&mstk=AUtExfCqdpLrtfZBMpHlzzBd4BnlC7tzUUeiT3J0fA3qHsu2DXPwwrYfBj6RnbJT6-kCAObne1anzxMQkUsrI1fwRKzyi4X1XtB7av67BeyaKyNMagwkDqaR2K6i7xO2BDdHDuNgpu_EmpqhuKL5vfPi-ckSQgDTKggag1wQkdXUwbCMF9bIxjAJPaclVj6uGA7CCo4_IFWBlpf8JTOmENecB3bF3x0t8RJBQ1fIbDVcTiSXArm89zMtEd4OC2KzR-MUcDU4ojhsboldt4I5eB3eB5PQ&csui=3&ved=2ahUKEwi2g6jruJySAxVvh_0HHQfvMWoQgK4QegQIBhAD) : Catalogue de formations consolidé, aidant à choisir des parcours allant de la sensibilisation à la pratique avancée, selon son rôle. 
+Initiatives spécifiques
+AI4EDU (AI for Education) : Projet de la [University of Luxembourg](https://www.uni.lu/research-en/research-areas/artificial-intelligence/ai-research/) pour l'échange scientifique et la recherche appliquée à l'éducation. 
+En résumé, le Luxembourg offre un écosystème complet pour apprendre l'IA, de l'introduction générale aux études spécialisées, avec un fort soutien gouvernemental et des plateformes unifiées comme le [Digital Learning Hub](https://www.dlh.lu/), selon www.dlh.lu et www.dlh.lu.
+
+
+
 ### RESTENA
 
 Les premiers directeurs de RESTENA étaient Théo Duhautpas et Antoine Barthel. Le directeur actuel est Gilles Massen.
