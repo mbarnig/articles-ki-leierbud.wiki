@@ -148,4 +148,8 @@ We offer a 3 year program. You can start with Level G0, Level One or Level Up, d
 
 ### AI Factory
 
-[AI Factory](https://aifactory.lu/build-and-test)
+* [AI Factory](https://aifactory.lu/build-and-test)
+
+### RESTENA Foundation
+
+* [Restena](https://www.linkedin.com/company/restena-foundation/posts/?feedView=all)
