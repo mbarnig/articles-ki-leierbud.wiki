@@ -145,3 +145,7 @@ We offer a 3 year program. You can start with Level G0, Level One or Level Up, d
 ### EduScript
 
 * [Eduscript](https://eduscript.lu)
+
+### AI Factory
+
+[AI Factory](https://aifactory.lu/build-and-test)
