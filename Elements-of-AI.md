@@ -13,7 +13,13 @@ Le Luxembourg poursuit sa stratégie de montée en compétences numériques avec
 Cette formation s’inscrit dans la mise en œuvre de la stratégie nationale en matière d’IA, qui vise notamment à renforcer les connaissances de base de la population. Depuis son introduction au Luxembourg, plus de 5.300 personnes ont déjà suivi le cours, soit 0,828% de la population active. L’objectif fixé pour 2030 est d’atteindre 1% de personnes formées.
 
 Cette formation s’inscrit dans la mise en œuvre de la stratégie nationale en matière d’IA, qui vise notamment à renforcer les connaissances de base de la population. Depuis son introduction au Luxembourg, plus de 5.300 personnes ont déjà suivi le cours, soit 0,828% de la population active. L’objectif fixé pour 2030 est d’atteindre 1% de personnes formées.
+
+[Paperjam](https://paperjam.lu/article/acquerir-gratuitement-connaiss)
+
+Le [Centre de Compétence de l'Université du Luxembourg](https://paperjam.lu/guide/organisation/01294657825/university-of-luxembourg-competence-centre), en étroite collaboration avec Innovative Initiatives (qui fait partie du Département des médias, de la connectivité et de la politique numérique du Ministère d'État), le Ministère de l'Éducation, de l'Enfance et de la Jeunesse, l'Université du Luxembourg, le DLH (Digital Learning Hub), WIDE&Co (Women in Digital Empowerment) et l'IFEN (Institut de Formation de l'Éducation Nationale), a le plaisir d'annoncer le lancement de la 4ème édition du programme luxembourgeois accompagnant le cours "Elements of AI", de renommée internationale et gratuit pour tous.
+
 ---------
+
 * Supported by the Luxembourg government
 * Part of the national artificial intelligence strategy,
 * Coordinated by the Department of Media, Connectivity and Digital Policy, 
