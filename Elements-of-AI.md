@@ -6,7 +6,10 @@ Elements of AI is a series of free online courses created by MinnaLearn and the 
 
 Registration is possible all year round, the course can be done at your own pace. However, we suggest to follow the Base Training between 2 March 2026 and 22 May 2026 to fully benefit from the Online Coaching Sessions and Talk Time.
 
+Le Luxembourg poursuit sa stratégie de montée en compétences numériques avec le lancement de la 5ᵉ édition de « Elements of AI Luxembourg », une initiative gratuite destinée à sensibiliser l’ensemble de la population aux enjeux et usages de l’intelligence artificielle.
+
 [RTL](https://infos.rtl.lu/news/luxembourg/le-luxembourg-accelere-la-formation-de-ses-citoyens-1158219754)
+
 ---------
 * Supported by the Luxembourg government
 * Part of the national artificial intelligence strategy,
