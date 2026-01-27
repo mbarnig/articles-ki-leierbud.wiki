@@ -1,5 +1,7 @@
 # Elements of AI
 
+[Elementsofai](https://www.elementsofai.lu/)
+
 ## An AI programme for all : What
 
 Elements of AI is a series of free online courses created by MinnaLearn and the University of Helsinki. 
