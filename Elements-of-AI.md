@@ -10,6 +10,9 @@ Le Luxembourg poursuit sa stratégie de montée en compétences numériques avec
 
 [RTL](https://infos.rtl.lu/news/luxembourg/le-luxembourg-accelere-la-formation-de-ses-citoyens-1158219754)
 
+Cette formation s’inscrit dans la mise en œuvre de la stratégie nationale en matière d’IA, qui vise notamment à renforcer les connaissances de base de la population. Depuis son introduction au Luxembourg, plus de 5.300 personnes ont déjà suivi le cours, soit 0,828% de la population active. L’objectif fixé pour 2030 est d’atteindre 1% de personnes formées.
+
+Cette formation s’inscrit dans la mise en œuvre de la stratégie nationale en matière d’IA, qui vise notamment à renforcer les connaissances de base de la population. Depuis son introduction au Luxembourg, plus de 5.300 personnes ont déjà suivi le cours, soit 0,828% de la population active. L’objectif fixé pour 2030 est d’atteindre 1% de personnes formées.
 ---------
 * Supported by the Luxembourg government
 * Part of the national artificial intelligence strategy,
